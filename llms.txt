@@ -2,8 +2,8 @@
 
 > The Gateway Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-11-27T19:26:10.663181+00:00
-Current catalog records: 216
+Snapshot collected: 2026-11-28T18:11:36.752454+00:00
+Current catalog records: 217
 
 ## Sources and interpretation
 
@@ -47,12 +47,13 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [IBM/mcp-context-forge](https://gateway.kymatalabs.com/p/ibm-mcp-context-forge/) — Gateways & Proxies
 - [seakee/CPA-Manager-Plus](https://gateway.kymatalabs.com/p/seakee-cpa-manager-plus/) — Observability Gateways
 - [yvgude/lean-ctx](https://gateway.kymatalabs.com/p/yvgude-lean-ctx/) — Gateways & Proxies
-- [respanai/respan-gateway](https://gateway.kymatalabs.com/p/respanai-respan-gateway/) — Gateways & Proxies
 - [duolahypercho/codex-router](https://gateway.kymatalabs.com/p/duolahypercho-codex-router/) — Routers
 - [edison7009/EchoBird](https://gateway.kymatalabs.com/p/edison7009-echobird/) — Routers
 - [Continuum-AI-Corp/OrcaRouter-Lite](https://gateway.kymatalabs.com/p/continuum-ai-corp-orcarouter-lite/) — Routers
-- [fuxicodex/Fuxi](https://gateway.kymatalabs.com/p/fuxicodex-fuxi/) — Routers
 - [dwgx/WindsurfAPI](https://gateway.kymatalabs.com/p/dwgx-windsurfapi/) — Gateways & Proxies
+- [respanai/respan-gateway](https://gateway.kymatalabs.com/p/respanai-respan-gateway/) — Gateways & Proxies
+- [MathewJames044/ai-api-proxy](https://gateway.kymatalabs.com/p/mathewjames044-ai-api-proxy/) — Routers
+- [fuxicodex/Fuxi](https://gateway.kymatalabs.com/p/fuxicodex-fuxi/) — Routers
 - [supercorp-ai/supergateway](https://gateway.kymatalabs.com/p/supercorp-ai-supergateway/) — Gateways & Proxies
 - [krakend/krakend-ce](https://gateway.kymatalabs.com/p/krakend-krakend-ce/) — Gateways & Proxies
 - [theagentrouter/agent-router](https://gateway.kymatalabs.com/p/theagentrouter-agent-router/) — Routers
@@ -61,7 +62,6 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [katanemo/plano](https://gateway.kymatalabs.com/p/katanemo-plano/) — Routers
 - [bestruirui/octopus](https://gateway.kymatalabs.com/p/bestruirui-octopus/) — Gateways & Proxies
 - [ThinkWatchProject/ThinkWatch-Lite](https://gateway.kymatalabs.com/p/thinkwatchproject-thinkwatch-lite/) — Gateways & Proxies
-- [shuishuipingan/qoder2api-hub](https://gateway.kymatalabs.com/p/shuishuipingan-qoder2api-hub/) — Gateways & Proxies
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
