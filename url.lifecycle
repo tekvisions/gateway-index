@@ -1306,6 +1306,53 @@
         }
       ],
       "evidence_sha256": "51a5fe669fb351826f8c961d469a0a272f98abec140ade4eea61b1d500948b4f"
+    },
+    {
+      "slug": "joeseesun-qiaomu-llm-mcp",
+      "entity": "joeseesun/qiaomu-llm-mcp",
+      "canonical_url": "https://gateway.kymatalabs.com/p/joeseesun-qiaomu-llm-mcp/",
+      "repository": "https://github.com/joeseesun/qiaomu-llm-mcp",
+      "summary": "The saved 2026-12-02 catalog classified joeseesun/qiaomu-llm-mcp under Routers; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Routers work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-02T07:53:48.264218+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "dd1ce2ec79fe2a2b0ff06c1d6c32c529d97cac79",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/joeseesun/qiaomu-llm-mcp/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "85595e0394265fce3b097cf506bdea4f0ac93eadbb1d20beaba2cad8596934c9",
+          "blob_sha": "1645aa193587f1c3dbc3898a9957efd35d79b24c"
+        }
+      ],
+      "evidence_sha256": "85595e0394265fce3b097cf506bdea4f0ac93eadbb1d20beaba2cad8596934c9"
+    },
+    {
+      "slug": "yatesdr-go-llm-proxy",
+      "entity": "yatesdr/go-llm-proxy",
+      "canonical_url": "https://gateway.kymatalabs.com/p/yatesdr-go-llm-proxy/",
+      "previous_repository": "https://github.com/yatesdr/go-llm-proxy",
+      "repository": "https://github.com/eidonix-ai/go-llm-proxy",
+      "summary": "Publisher description of yatesdr/go-llm-proxy: Lightweight proxy for LLM. The saved 2026-12-02 catalog classified it under Gateways & Proxies.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Gateways & Proxies work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves yatesdr/go-llm-proxy to eidonix-ai/go-llm-proxy. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-02T07:53:48.264218+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "dd1ce2ec79fe2a2b0ff06c1d6c32c529d97cac79",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/eidonix-ai/go-llm-proxy/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "970655d5511d151f22a4ccf8cafb08774edeb3c04db51bc96e65f783b1081e3c",
+          "blob_sha": "ffde63354fd03a4e8f6d4261618e037e26afcec1"
+        }
+      ],
+      "evidence_sha256": "970655d5511d151f22a4ccf8cafb08774edeb3c04db51bc96e65f783b1081e3c"
     }
   ],
   "retirements": [],
