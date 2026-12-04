@@ -2,8 +2,8 @@
 
 > The Gateway Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-03T12:32:21.363982+00:00
-Current catalog records: 219
+Snapshot collected: 2026-12-04T18:58:34.119358+00:00
+Current catalog records: 223
 
 ## Sources and interpretation
 
@@ -47,21 +47,21 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [looplj/axonhub](https://gateway.kymatalabs.com/p/looplj-axonhub/) — Observability Gateways
 - [IBM/mcp-context-forge](https://gateway.kymatalabs.com/p/ibm-mcp-context-forge/) — Gateways & Proxies
 - [cpamp-hq/cpamp](https://gateway.kymatalabs.com/p/cpamp-hq-cpamp/) — Observability Gateways
-- [duolahypercho/codex-router](https://gateway.kymatalabs.com/p/duolahypercho-codex-router/) — Routers
 - [yvgude/lean-ctx](https://gateway.kymatalabs.com/p/yvgude-lean-ctx/) — Gateways & Proxies
-- [edison7009/EchoBird](https://gateway.kymatalabs.com/p/edison7009-echobird/) — Routers
 - [Continuum-AI-Corp/OrcaRouter-Lite](https://gateway.kymatalabs.com/p/continuum-ai-corp-orcarouter-lite/) — Routers
+- [respanai/respan-gateway](https://gateway.kymatalabs.com/p/respanai-respan-gateway/) — Gateways & Proxies
+- [duolahypercho/codex-router](https://gateway.kymatalabs.com/p/duolahypercho-codex-router/) — Routers
+- [edison7009/EchoBird](https://gateway.kymatalabs.com/p/edison7009-echobird/) — Routers
 - [dwgx/WindsurfAPI](https://gateway.kymatalabs.com/p/dwgx-windsurfapi/) — Gateways & Proxies
 - [supercorp-ai/supergateway](https://gateway.kymatalabs.com/p/supercorp-ai-supergateway/) — Gateways & Proxies
-- [respanai/respan-gateway](https://gateway.kymatalabs.com/p/respanai-respan-gateway/) — Gateways & Proxies
+- [ForceCarpenterHearth/freellmapi-hub](https://gateway.kymatalabs.com/p/forcecarpenterhearth-freellmapi-hub/) — Gateways & Proxies
 - [krakend/krakend-ce](https://gateway.kymatalabs.com/p/krakend-krakend-ce/) — Gateways & Proxies
 - [theagentrouter/agent-router](https://gateway.kymatalabs.com/p/theagentrouter-agent-router/) — Routers
 - [yanstd888/9routerx](https://gateway.kymatalabs.com/p/yanstd888-9routerx/) — Routers
 - [fuxicodex/Fuxi](https://gateway.kymatalabs.com/p/fuxicodex-fuxi/) — Routers
 - [ThinkWatchProject/ThinkWatch-Lite](https://gateway.kymatalabs.com/p/thinkwatchproject-thinkwatch-lite/) — Gateways & Proxies
 - [dayuwang401/VidRouteBench](https://gateway.kymatalabs.com/p/dayuwang401-vidroutebench/) — Routers
-- [jaredfreellm/FREELLM_INSTALL](https://gateway.kymatalabs.com/p/jaredfreellm-freellm-install/) — Routers
-- [MathewJames044/ai-api-proxy](https://gateway.kymatalabs.com/p/mathewjames044-ai-api-proxy/) — Routers
+- [allswebtech/hoprig](https://gateway.kymatalabs.com/p/allswebtech-hoprig/) — Gateways & Proxies
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope

@@ -1353,6 +1353,30 @@
         }
       ],
       "evidence_sha256": "970655d5511d151f22a4ccf8cafb08774edeb3c04db51bc96e65f783b1081e3c"
+    },
+    {
+      "slug": "messkan-prompt-cache",
+      "entity": "messkan/prompt-cache",
+      "canonical_url": "https://gateway.kymatalabs.com/p/messkan-prompt-cache/",
+      "previous_repository": "https://github.com/messkan/prompt-cache",
+      "repository": "https://github.com/skyndr/prompt-cache",
+      "summary": "Publisher description of messkan/prompt-cache: Cut LLM costs by up to 80% and unlock sub-millisecond responses with intelligent semantic caching.A drop-in, provider-agnostic LLM proxy written in Go with sub-millisecond response. The saved 2026-12-03 catalog classified it under Caching & Cost.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Caching & Cost work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves messkan/prompt-cache to skyndr/prompt-cache. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-03T12:32:21.363982+00:00",
+      "reviewed_on": "2026-12-04",
+      "last_successful_source_commit": "1203ea8ef955661a0234fd27c5a343832c17ab8f",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-04 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/skyndr/prompt-cache/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "c812477ba24528521681393bb0c8e1657af367bfb5aa865300f66377e4ac29bb",
+          "blob_sha": "c5bdfe67e3fff39624fc61cd31ed9ee17524170e"
+        }
+      ],
+      "evidence_sha256": "c812477ba24528521681393bb0c8e1657af367bfb5aa865300f66377e4ac29bb"
     }
   ],
   "retirements": [],
