@@ -42,7 +42,7 @@
   "mission": "Kymata Labs makes open-source AI tools, models and infrastructure easier to understand through focused, source-backed indexes. We publish dated source signals, explain ranking methods and limitations, and separate advertising from ranking and inclusion.",
   "scope": "Explore gateways, routing and inference infrastructure for AI applications.",
   "snapshot": {
-    "collected_at": "2026-12-07T23:46:38.129846+00:00",
+    "collected_at": "2026-12-08T21:54:42.396875+00:00",
     "records_in_saved_snapshot": 224,
     "coverage": "focused source selection; not an exhaustive census of the ecosystem"
   },
