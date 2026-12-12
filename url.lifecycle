@@ -1424,6 +1424,52 @@
         }
       ],
       "evidence_sha256": "e15c32cc5713ed821785fc2d64401f665d8bb827284d85532eaa9a837ab6c655"
+    },
+    {
+      "slug": "alexei-led-claude-router",
+      "entity": "alexei-led/claude-router",
+      "canonical_url": "https://gateway.kymatalabs.com/p/alexei-led-claude-router/",
+      "repository": "https://github.com/alexei-led/claude-router",
+      "summary": "Publisher description of alexei-led/claude-router: Claude Code plugin that picks the model and effort for each turn (micro, low, medium, or high tier), advised by Jev, Clef, OpenAI, or a local Ollama classifier. The saved 2026-12-11 catalog classified it under Routers.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Routers work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T03:19:09.187978+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "31a51b3bc128a95c2dd3d05950e4cf27dcee75d3",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/alexei-led/claude-router/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "12ffd642f3265f91f6447db9f2db6257f78ea33034285e443b3a1b3c1fe67f77",
+          "blob_sha": "c4728b39231a52a4d4e581c2ea0b3eb7c55cff3d"
+        }
+      ],
+      "evidence_sha256": "12ffd642f3265f91f6447db9f2db6257f78ea33034285e443b3a1b3c1fe67f77"
+    },
+    {
+      "slug": "andrewginns-cot-at-home",
+      "entity": "andrewginns/CoT-at-Home",
+      "canonical_url": "https://gateway.kymatalabs.com/p/andrewginns-cot-at-home/",
+      "repository": "https://github.com/andrewginns/CoT-at-Home",
+      "summary": "Publisher description of andrewginns/CoT-at-Home: Who needs o1 anyways. Add CoT to any OpenAI compatible endpoint. The saved 2026-12-11 catalog classified it under Gateways & Proxies.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Gateways & Proxies work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T03:19:09.187978+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "31a51b3bc128a95c2dd3d05950e4cf27dcee75d3",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/andrewginns/CoT-at-Home/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "eeb22b9b900f3164eca1709d907285d93aa2561478f5700890f6932ae5751183",
+          "blob_sha": "59d726b6779ce2f5299f57de86fdf808ce0ef3a0"
+        }
+      ],
+      "evidence_sha256": "eeb22b9b900f3164eca1709d907285d93aa2561478f5700890f6932ae5751183"
     }
   ],
   "retirements": [],
