@@ -1470,6 +1470,29 @@
         }
       ],
       "evidence_sha256": "eeb22b9b900f3164eca1709d907285d93aa2561478f5700890f6932ae5751183"
+    },
+    {
+      "slug": "modu-ai-moai-adk",
+      "entity": "modu-ai/moai-adk",
+      "canonical_url": "https://gateway.kymatalabs.com/p/modu-ai-moai-adk/",
+      "repository": "https://github.com/modu-ai/moai-adk",
+      "summary": "Publisher description of modu-ai/moai-adk: Agentic development harness for Claude Code, SPEC-driven plan/run/sync, TRUST 5 quality gates, model+effort routing, and Claude×GLM multi-LLM cost control. Single Go binary, 16 languages, zero deps. The saved 2026-12-12 catalog classified it under Routers.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Routers work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-12T03:14:45.384377+00:00",
+      "reviewed_on": "2026-12-13",
+      "last_successful_source_commit": "69e54146acfbc70f8aaa31b3f4dd721427380509",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-13 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/modu-ai/moai-adk/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "a1f03a35248cc9a61a1a84f3bf880f8b64381c90acbe6dd493f0b6f2255fa1b8",
+          "blob_sha": "f891cb78bc03d18852fd5a38206b7c5c29ae6f6e"
+        }
+      ],
+      "evidence_sha256": "a1f03a35248cc9a61a1a84f3bf880f8b64381c90acbe6dd493f0b6f2255fa1b8"
     }
   ],
   "retirements": [],
