@@ -1493,6 +1493,29 @@
         }
       ],
       "evidence_sha256": "a1f03a35248cc9a61a1a84f3bf880f8b64381c90acbe6dd493f0b6f2255fa1b8"
+    },
+    {
+      "slug": "tiylabs-tiygate",
+      "entity": "tiylabs/tiygate",
+      "canonical_url": "https://gateway.kymatalabs.com/p/tiylabs-tiygate/",
+      "repository": "https://github.com/tiylabs/tiygate",
+      "summary": "The saved 2026-12-13 catalog classified tiylabs/tiygate under Gateways & Proxies; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Gateways & Proxies work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-13T01:57:39.815515+00:00",
+      "reviewed_on": "2026-12-14",
+      "last_successful_source_commit": "9865b8bcd1e32709b337cb7d513beb6222e01148",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-14 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/tiylabs/tiygate/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "2558d63700607b12a86c4d971e86220916ba4272dda82a106574667dcc3e79f2",
+          "blob_sha": "3ebb02c4992683c3d884943463fdc3e174390c9b"
+        }
+      ],
+      "evidence_sha256": "2558d63700607b12a86c4d971e86220916ba4272dda82a106574667dcc3e79f2"
     }
   ],
   "retirements": [],
