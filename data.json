@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T04:43:51.023921+00:00",
- "count": 228,
+ "generated_at": "2026-12-16T19:53:50.147784+00:00",
+ "count": 230,
  "categories": [
   {
    "name": "Gateways & Proxies",
-   "count": 122
+   "count": 121
   },
   {
    "name": "Routers",
-   "count": 68
+   "count": 69
   },
   {
    "name": "Self-Hosted Platforms",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Observability Gateways",
@@ -23,11 +23,11 @@
    "count": 8
   },
   {
-   "name": "Collections",
-   "count": 4
+   "name": "Caching & Cost",
+   "count": 5
   },
   {
-   "name": "Caching & Cost",
+   "name": "Collections",
    "count": 4
   }
  ],
@@ -39,12 +39,12 @@
    "url": "https://github.com/cheaper-inference/OmniRoute",
    "owner": "cheaper-inference",
    "owner_avatar": "https://avatars.githubusercontent.com/u/320819803?v=4",
-   "stars": 94327,
-   "forks": 14978,
-   "open_issues": 1240,
+   "stars": 94463,
+   "forks": 15018,
+   "open_issues": 1007,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:31:09Z",
+   "pushed_at": "2026-12-16T19:52:55Z",
    "created_at": "2026-02-13T12:38:31Z",
    "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
    "source_description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
@@ -82,12 +82,12 @@
    "url": "https://github.com/tashfeenahmed/freellmapi",
    "owner": "tashfeenahmed",
    "owner_avatar": "https://avatars.githubusercontent.com/u/9307356?v=4",
-   "stars": 65924,
-   "forks": 9902,
-   "open_issues": 61,
+   "stars": 66165,
+   "forks": 9953,
+   "open_issues": 58,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T00:31:41Z",
+   "pushed_at": "2026-12-16T09:42:39Z",
    "created_at": "2026-04-21T13:38:59Z",
    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
    "source_description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
@@ -104,12 +104,12 @@
    "url": "https://github.com/BerriAI/litellm",
    "owner": "BerriAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/121462774?v=4",
-   "stars": 65109,
-   "forks": 14126,
-   "open_issues": 6384,
+   "stars": 65154,
+   "forks": 14146,
+   "open_issues": 6447,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:41:54Z",
+   "pushed_at": "2026-12-16T19:52:47Z",
    "created_at": "2023-07-27T00:09:52Z",
    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
    "source_description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
@@ -143,9 +143,9 @@
    "url": "https://github.com/QuantumNous/new-api",
    "owner": "QuantumNous",
    "owner_avatar": "https://avatars.githubusercontent.com/u/205075698?v=4",
-   "stars": 53578,
-   "forks": 13159,
-   "open_issues": 1258,
+   "stars": 53629,
+   "forks": 13163,
+   "open_issues": 1261,
    "language": "Go",
    "license": "AGPL-3.0",
    "pushed_at": "2026-12-14T08:49:09Z",
@@ -177,9 +177,9 @@
    "url": "https://github.com/Kong/kong",
    "owner": "Kong",
    "owner_avatar": "https://avatars.githubusercontent.com/u/962416?v=4",
-   "stars": 44493,
+   "stars": 44496,
    "forks": 5262,
-   "open_issues": 245,
+   "open_issues": 246,
    "language": "Lua",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-15T15:04:06Z",
@@ -220,12 +220,12 @@
    "url": "https://github.com/fosrl/pangolin",
    "owner": "fosrl",
    "owner_avatar": "https://avatars.githubusercontent.com/u/183037913?v=4",
-   "stars": 24285,
-   "forks": 911,
-   "open_issues": 143,
+   "stars": 24298,
+   "forks": 914,
+   "open_issues": 140,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T01:32:25Z",
+   "pushed_at": "2026-12-16T19:33:59Z",
    "created_at": "2024-09-27T02:16:47Z",
    "description": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
    "source_description": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
@@ -263,12 +263,12 @@
    "url": "https://github.com/lidge-jun/opencodex",
    "owner": "lidge-jun",
    "owner_avatar": "https://avatars.githubusercontent.com/u/243035832?v=4",
-   "stars": 19080,
-   "forks": 1604,
-   "open_issues": 178,
+   "stars": 19101,
+   "forks": 1605,
+   "open_issues": 179,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T23:05:32Z",
+   "pushed_at": "2026-12-16T13:34:46Z",
    "created_at": "2026-06-18T23:03:18Z",
    "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
    "source_description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
@@ -306,12 +306,12 @@
    "url": "https://github.com/apache/apisix",
    "owner": "apache",
    "owner_avatar": "https://avatars.githubusercontent.com/u/47359?v=4",
-   "stars": 17436,
+   "stars": 17438,
    "forks": 3037,
-   "open_issues": 306,
+   "open_issues": 310,
    "language": "Lua",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:21:43Z",
+   "pushed_at": "2026-12-16T10:57:20Z",
    "created_at": "2019-04-10T02:02:05Z",
    "description": "Apache APISIX uses NGINX and etcd with dynamic routing and plugin loading. Publisher documentation covers API traffic management and AI proxy plugins for provider routing, retries and token-based rate limits.",
    "source_description": "The Cloud-Native API Gateway and AI Gateway",
@@ -353,11 +353,11 @@
    "owner": "TykTechnologies",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16121529?v=4",
    "stars": 10911,
-   "forks": 1174,
-   "open_issues": 535,
+   "forks": 1173,
+   "open_issues": 539,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-15T18:59:23Z",
+   "pushed_at": "2026-12-16T19:37:53Z",
    "created_at": "2014-05-07T14:38:24Z",
    "description": "Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol)",
    "source_description": "Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol)",
@@ -395,12 +395,12 @@
    "url": "https://github.com/maximhq/bifrost",
    "owner": "maximhq",
    "owner_avatar": "https://avatars.githubusercontent.com/u/139708451?v=4",
-   "stars": 10462,
-   "forks": 1773,
-   "open_issues": 1765,
+   "stars": 10482,
+   "forks": 1779,
+   "open_issues": 1804,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T22:46:54Z",
+   "pushed_at": "2026-12-16T19:46:46Z",
    "created_at": "2025-03-19T07:21:26Z",
    "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
    "source_description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
@@ -438,9 +438,9 @@
    "url": "https://github.com/higress-group/higress",
    "owner": "higress-group",
    "owner_avatar": "https://avatars.githubusercontent.com/u/116630909?v=4",
-   "stars": 9976,
-   "forks": 1435,
-   "open_issues": 1540,
+   "stars": 9981,
+   "forks": 1436,
+   "open_issues": 1544,
    "language": "Go",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-10T09:31:52Z",
@@ -466,8 +466,8 @@
    "url": "https://github.com/justlovemaki/AIClient2API",
    "owner": "justlovemaki",
    "owner_avatar": "https://avatars.githubusercontent.com/u/22851716?v=4",
-   "stars": 9054,
-   "forks": 1403,
+   "stars": 9056,
+   "forks": 1402,
    "open_issues": 6,
    "language": "JavaScript",
    "license": "GPL-3.0",
@@ -497,12 +497,12 @@
    "url": "https://github.com/mnfst/llm-gateway",
    "owner": "mnfst",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8403534?v=4",
-   "stars": 7706,
-   "forks": 543,
-   "open_issues": 82,
+   "stars": 7709,
+   "forks": 546,
+   "open_issues": 78,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T23:09:27Z",
+   "pushed_at": "2026-12-16T19:52:52Z",
    "created_at": "2022-09-27T16:33:35Z",
    "description": "Open Source LLM Gateway 🦚",
    "source_description": "Open Source LLM Gateway 🦚",
@@ -533,14 +533,57 @@
    "rank": 13
   },
   {
+   "name": "hoprig",
+   "full_name": "allswebtech/hoprig",
+   "slug": "allswebtech-hoprig",
+   "url": "https://github.com/allswebtech/hoprig",
+   "owner": "allswebtech",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/241540521?v=4",
+   "stars": 999,
+   "forks": 105,
+   "open_issues": 1,
+   "language": "JavaScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T12:26:17Z",
+   "created_at": "2026-11-14T15:18:37Z",
+   "description": "Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.",
+   "source_description": "Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.",
+   "description_review": {},
+   "topics": [
+    "agent-skills",
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "cli",
+    "coding-agent",
+    "dashboard",
+    "dev-environment",
+    "developer-tools",
+    "llm-gateway",
+    "mcp",
+    "mobile",
+    "multi-machine",
+    "nodejs",
+    "opencode",
+    "remote-development",
+    "self-hosted",
+    "tmux",
+    "usage-limits",
+    "web-terminal"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 75,
+   "rank": 14
+  },
+  {
    "name": "Intelligent-Model-Router",
    "full_name": "sherwinvishesh/Intelligent-Model-Router",
    "slug": "sherwinvishesh-intelligent-model-router",
    "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
    "owner": "sherwinvishesh",
    "owner_avatar": "https://avatars.githubusercontent.com/u/60791187?v=4",
-   "stars": 831,
-   "forks": 155,
+   "stars": 833,
+   "forks": 156,
    "open_issues": 3,
    "language": "Python",
    "license": "Apache-2.0",
@@ -568,7 +611,7 @@
    ],
    "category": "Routers",
    "momentum": 75,
-   "rank": 14
+   "rank": 15
   },
   {
    "name": "gpt-load",
@@ -577,7 +620,7 @@
    "url": "https://github.com/tbphp/gpt-load",
    "owner": "tbphp",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17903218?v=4",
-   "stars": 7266,
+   "stars": 7269,
    "forks": 805,
    "open_issues": 16,
    "language": "Go",
@@ -606,7 +649,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 74,
-   "rank": 15
+   "rank": 16
   },
   {
    "name": "plano",
@@ -617,7 +660,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/112724757?v=4",
    "stars": 7150,
    "forks": 511,
-   "open_issues": 163,
+   "open_issues": 164,
    "language": "Rust",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-13T04:49:16Z",
@@ -646,7 +689,7 @@
    ],
    "category": "Routers",
    "momentum": 74,
-   "rank": 16
+   "rank": 17
   },
   {
    "name": "agentgateway",
@@ -655,12 +698,12 @@
    "url": "https://github.com/agentgateway/agentgateway",
    "owner": "agentgateway",
    "owner_avatar": "https://avatars.githubusercontent.com/u/208695296?v=4",
-   "stars": 6851,
-   "forks": 1217,
-   "open_issues": 427,
+   "stars": 6870,
+   "forks": 1219,
+   "open_issues": 437,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T01:03:00Z",
+   "pushed_at": "2026-12-16T19:43:42Z",
    "created_at": "2025-03-18T20:55:22Z",
    "description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
    "source_description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
@@ -680,7 +723,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 74,
-   "rank": 17
+   "rank": 18
   },
   {
    "name": "semantic-router",
@@ -689,12 +732,12 @@
    "url": "https://github.com/vllm-project/semantic-router",
    "owner": "vllm-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/136984999?v=4",
-   "stars": 6721,
-   "forks": 1238,
-   "open_issues": 743,
+   "stars": 6726,
+   "forks": 1241,
+   "open_issues": 755,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:55:43Z",
+   "pushed_at": "2026-12-16T16:28:28Z",
    "created_at": "2025-08-26T21:49:50Z",
    "description": "An open, programmable decision layer for models and compute.",
    "source_description": "An open, programmable decision layer for models and compute.",
@@ -714,7 +757,7 @@
    ],
    "category": "Routers",
    "momentum": 74,
-   "rank": 18
+   "rank": 19
   },
   {
    "name": "ClawRouter",
@@ -724,11 +767,11 @@
    "owner": "BlockRunAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/250889376?v=4",
    "stars": 6674,
-   "forks": 650,
-   "open_issues": 13,
+   "forks": 649,
+   "open_issues": 12,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T01:32:20Z",
+   "pushed_at": "2026-12-16T16:32:52Z",
    "created_at": "2026-02-03T17:32:00Z",
    "description": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
    "source_description": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
@@ -753,7 +796,7 @@
    ],
    "category": "Routers",
    "momentum": 74,
-   "rank": 19
+   "rank": 20
   },
   {
    "name": "router",
@@ -762,12 +805,12 @@
    "url": "https://github.com/weave-os/router",
    "owner": "weave-os",
    "owner_avatar": "https://avatars.githubusercontent.com/u/174961884?v=4",
-   "stars": 6486,
+   "stars": 6500,
    "forks": 335,
-   "open_issues": 492,
+   "open_issues": 494,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T02:39:09Z",
+   "pushed_at": "2026-12-16T18:38:25Z",
    "created_at": "2026-04-27T17:56:27Z",
    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
    "source_description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
@@ -783,7 +826,38 @@
    ],
    "category": "Routers",
    "momentum": 74,
-   "rank": 20
+   "rank": 21
+  },
+  {
+   "name": "OpenCursor",
+   "full_name": "PawanOsman/OpenCursor",
+   "slug": "pawanosman-opencursor",
+   "url": "https://github.com/PawanOsman/OpenCursor",
+   "owner": "PawanOsman",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/8727627?v=4",
+   "stars": 6054,
+   "forks": 1033,
+   "open_issues": 13,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T11:53:34Z",
+   "created_at": "2022-12-06T16:39:11Z",
+   "description": "Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), semantic search, and MCP support",
+   "source_description": "Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), semantic search, and MCP support",
+   "description_review": {},
+   "topics": [
+    "agent",
+    "ai",
+    "code",
+    "coder",
+    "cursor",
+    "extension",
+    "ide",
+    "vscode"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 74,
+   "rank": 22
   },
   {
    "name": "kgateway",
@@ -792,12 +866,12 @@
    "url": "https://github.com/kgateway-dev/kgateway",
    "owner": "kgateway-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/186092512?v=4",
-   "stars": 5773,
-   "forks": 863,
-   "open_issues": 267,
+   "stars": 5774,
+   "forks": 865,
+   "open_issues": 281,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T18:15:28Z",
+   "pushed_at": "2026-12-16T19:32:52Z",
    "created_at": "2018-01-22T20:19:49Z",
    "description": "Kgateway implements the Kubernetes Gateway API as an Envoy control plane. Its publisher says the agentgateway control plane moved to the separate agentgateway repository starting with version 2.3.0.",
    "source_description": "The Cloud-Native API Gateway and AI Gateway",
@@ -822,7 +896,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 74,
-   "rank": 21
+   "rank": 23
   },
   {
    "name": "Agent2API",
@@ -831,12 +905,12 @@
    "url": "https://github.com/aimod-cc/Agent2API",
    "owner": "aimod-cc",
    "owner_avatar": "https://avatars.githubusercontent.com/u/57995614?v=4",
-   "stars": 3780,
-   "forks": 1033,
-   "open_issues": 16,
+   "stars": 3828,
+   "forks": 1042,
+   "open_issues": 20,
    "language": "Rust",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-16T00:50:39Z",
+   "pushed_at": "2026-12-16T06:40:38Z",
    "created_at": "2026-09-11T07:42:14Z",
    "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
    "source_description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
@@ -854,7 +928,7 @@
    ],
    "category": "Routers",
    "momentum": 74,
-   "rank": 22
+   "rank": 24
   },
   {
    "name": "GPT-Rankings",
@@ -863,9 +937,9 @@
    "url": "https://github.com/lmdk321321/GPT-Rankings",
    "owner": "lmdk321321",
    "owner_avatar": "https://avatars.githubusercontent.com/u/212096446?v=4",
-   "stars": 1129,
+   "stars": 1136,
    "forks": 81,
-   "open_issues": 27,
+   "open_issues": 28,
    "language": "HTML",
    "license": "",
    "pushed_at": "2026-12-14T03:40:55Z",
@@ -892,50 +966,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 74,
-   "rank": 23
-  },
-  {
-   "name": "hoprig",
-   "full_name": "allswebtech/hoprig",
-   "slug": "allswebtech-hoprig",
-   "url": "https://github.com/allswebtech/hoprig",
-   "owner": "allswebtech",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/241540521?v=4",
-   "stars": 987,
-   "forks": 103,
-   "open_issues": 0,
-   "language": "JavaScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T12:48:31Z",
-   "created_at": "2026-11-14T15:18:37Z",
-   "description": "Hoprig sets up a computer for Claude Code and OpenCode, puts every session on one dashboard, also on a phone, and moves it to another provider at a usage limit.",
-   "source_description": "Hoprig sets up a computer for Claude Code and OpenCode, puts every session on one dashboard, also on a phone, and moves it to another provider at a usage limit.",
-   "description_review": {},
-   "topics": [
-    "agent-skills",
-    "ai-coding",
-    "claude",
-    "claude-code",
-    "cli",
-    "coding-agent",
-    "dashboard",
-    "dev-environment",
-    "developer-tools",
-    "llm-gateway",
-    "mcp",
-    "mobile",
-    "multi-machine",
-    "nodejs",
-    "opencode",
-    "remote-development",
-    "self-hosted",
-    "tmux",
-    "usage-limits",
-    "web-terminal"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 74,
-   "rank": 24
+   "rank": 25
   },
   {
    "name": "gateway",
@@ -944,9 +975,9 @@
    "url": "https://github.com/Portkey-AI/gateway",
    "owner": "Portkey-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131141116?v=4",
-   "stars": 13515,
-   "forks": 1446,
-   "open_issues": 393,
+   "stars": 13520,
+   "forks": 1448,
+   "open_issues": 394,
    "language": "TypeScript",
    "license": "MIT",
    "pushed_at": "2026-11-20T03:19:48Z",
@@ -973,37 +1004,6 @@
    ],
    "category": "Routers",
    "momentum": 73,
-   "rank": 25
-  },
-  {
-   "name": "OpenCursor",
-   "full_name": "PawanOsman/OpenCursor",
-   "slug": "pawanosman-opencursor",
-   "url": "https://github.com/PawanOsman/OpenCursor",
-   "owner": "PawanOsman",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/8727627?v=4",
-   "stars": 6053,
-   "forks": 1033,
-   "open_issues": 12,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-11T13:04:56Z",
-   "created_at": "2022-12-06T16:39:11Z",
-   "description": "Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), semantic search, and MCP support",
-   "source_description": "Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), semantic search, and MCP support",
-   "description_review": {},
-   "topics": [
-    "agent",
-    "ai",
-    "code",
-    "coder",
-    "cursor",
-    "extension",
-    "ide",
-    "vscode"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 73,
    "rank": 26
   },
   {
@@ -1013,12 +1013,12 @@
    "url": "https://github.com/looplj/axonhub",
    "owner": "looplj",
    "owner_avatar": "https://avatars.githubusercontent.com/u/231043908?v=4",
-   "stars": 5552,
-   "forks": 789,
-   "open_issues": 116,
+   "stars": 5555,
+   "forks": 788,
+   "open_issues": 114,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T11:20:25Z",
+   "pushed_at": "2026-12-16T09:20:14Z",
    "created_at": "2025-09-09T17:04:33Z",
    "description": "⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.",
    "source_description": "⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.",
@@ -1051,12 +1051,12 @@
    "url": "https://github.com/IBM/mcp-context-forge",
    "owner": "IBM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1459110?v=4",
-   "stars": 5009,
-   "forks": 1047,
-   "open_issues": 1106,
+   "stars": 5016,
+   "forks": 1050,
+   "open_issues": 1112,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T18:39:43Z",
+   "pushed_at": "2026-12-16T10:56:06Z",
    "created_at": "2025-05-08T08:16:59Z",
    "description": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins.",
    "source_description": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins.",
@@ -1096,10 +1096,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/339888961?v=4",
    "stars": 4155,
    "forks": 474,
-   "open_issues": 32,
+   "open_issues": 30,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-16T03:33:44Z",
+   "pushed_at": "2026-12-16T16:46:07Z",
    "created_at": "2026-05-17T09:41:43Z",
    "description": "A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.",
    "source_description": "A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.",
@@ -1124,34 +1124,6 @@
    "rank": 29
   },
   {
-   "name": "codex-router",
-   "full_name": "duolahypercho/codex-router",
-   "slug": "duolahypercho-codex-router",
-   "url": "https://github.com/duolahypercho/codex-router",
-   "owner": "duolahypercho",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/108492647?v=4",
-   "stars": 4000,
-   "forks": 397,
-   "open_issues": 45,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-14T15:14:28Z",
-   "created_at": "2026-07-19T23:16:41Z",
-   "description": "External-model router for Codex with guided Kimi OAuth/API, DeepSeek, safe migration, and rollback.",
-   "source_description": "External-model router for Codex with guided Kimi OAuth/API, DeepSeek, safe migration, and rollback.",
-   "description_review": {},
-   "topics": [
-    "codex",
-    "deepseek",
-    "kimi",
-    "litellm",
-    "model-router"
-   ],
-   "category": "Routers",
-   "momentum": 72,
-   "rank": 30
-  },
-  {
    "name": "lean-ctx",
    "full_name": "yvgude/lean-ctx",
    "slug": "yvgude-lean-ctx",
@@ -1163,7 +1135,7 @@
    "open_issues": 7,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T12:07:40Z",
+   "pushed_at": "2026-12-16T15:30:50Z",
    "created_at": "2026-03-23T19:48:59Z",
    "description": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.",
    "source_description": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.",
@@ -1191,7 +1163,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 72,
-   "rank": 31
+   "rank": 30
   },
   {
    "name": "OrcaRouter-Lite",
@@ -1229,6 +1201,34 @@
    ],
    "category": "Routers",
    "momentum": 71,
+   "rank": 31
+  },
+  {
+   "name": "codex-router",
+   "full_name": "duolahypercho/codex-router",
+   "slug": "duolahypercho-codex-router",
+   "url": "https://github.com/duolahypercho/codex-router",
+   "owner": "duolahypercho",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/108492647?v=4",
+   "stars": 3999,
+   "forks": 398,
+   "open_issues": 46,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-14T15:14:28Z",
+   "created_at": "2026-07-19T23:16:41Z",
+   "description": "External-model router for Codex with guided Kimi OAuth/API, DeepSeek, safe migration, and rollback.",
+   "source_description": "External-model router for Codex with guided Kimi OAuth/API, DeepSeek, safe migration, and rollback.",
+   "description_review": {},
+   "topics": [
+    "codex",
+    "deepseek",
+    "kimi",
+    "litellm",
+    "model-router"
+   ],
+   "category": "Routers",
+   "momentum": 71,
    "rank": 32
   },
   {
@@ -1238,12 +1238,12 @@
    "url": "https://github.com/edison7009/EchoBird",
    "owner": "edison7009",
    "owner_avatar": "https://avatars.githubusercontent.com/u/244278055?v=4",
-   "stars": 3621,
+   "stars": 3623,
    "forks": 410,
    "open_issues": 404,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T12:43:33Z",
+   "pushed_at": "2026-12-16T18:57:59Z",
    "created_at": "2026-02-15T12:36:33Z",
    "description": "All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.",
    "source_description": "All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.",
@@ -1277,7 +1277,7 @@
    "url": "https://github.com/dwgx/WindsurfAPI",
    "owner": "dwgx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/143298346?v=4",
-   "stars": 3159,
+   "stars": 3160,
    "forks": 624,
    "open_issues": 7,
    "language": "JavaScript",
@@ -1314,40 +1314,18 @@
    "rank": 34
   },
   {
-   "name": "supergateway",
-   "full_name": "supercorp-ai/supergateway",
-   "slug": "supercorp-ai-supergateway",
-   "url": "https://github.com/supercorp-ai/supergateway",
-   "owner": "supercorp-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/152935339?v=4",
-   "stars": 3066,
-   "forks": 281,
-   "open_issues": 7,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-16T00:58:04Z",
-   "created_at": "2024-12-21T12:23:48Z",
-   "description": "Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.",
-   "source_description": "Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.",
-   "description_review": {},
-   "topics": [],
-   "category": "Gateways & Proxies",
-   "momentum": 71,
-   "rank": 35
-  },
-  {
    "name": "respan-gateway",
    "full_name": "respanai/respan-gateway",
    "slug": "respanai-respan-gateway",
    "url": "https://github.com/respanai/respan-gateway",
    "owner": "respanai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127563612?v=4",
-   "stars": 1500,
-   "forks": 237,
+   "stars": 1514,
+   "forks": 239,
    "open_issues": 71,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T20:14:51Z",
+   "pushed_at": "2026-12-16T16:48:04Z",
    "created_at": "2026-09-25T03:58:19Z",
    "description": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
    "source_description": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
@@ -1376,6 +1354,28 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 71,
+   "rank": 35
+  },
+  {
+   "name": "supergateway",
+   "full_name": "supercorp-ai/supergateway",
+   "slug": "supercorp-ai-supergateway",
+   "url": "https://github.com/supercorp-ai/supergateway",
+   "owner": "supercorp-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/152935339?v=4",
+   "stars": 3069,
+   "forks": 281,
+   "open_issues": 7,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T10:12:28Z",
+   "created_at": "2024-12-21T12:23:48Z",
+   "description": "Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.",
+   "source_description": "Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.",
+   "description_review": {},
+   "topics": [],
+   "category": "Gateways & Proxies",
+   "momentum": 70,
    "rank": 36
   },
   {
@@ -1385,12 +1385,12 @@
    "url": "https://github.com/krakend/krakend-ce",
    "owner": "krakend",
    "owner_avatar": "https://avatars.githubusercontent.com/u/92540622?v=4",
-   "stars": 2714,
-   "forks": 504,
-   "open_issues": 40,
+   "stars": 2715,
+   "forks": 505,
+   "open_issues": 39,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T15:30:27Z",
+   "pushed_at": "2026-12-16T12:15:11Z",
    "created_at": "2017-12-03T16:29:18Z",
    "description": "KrakenD Community Edition: High-performance, stateless, declarative, API Gateway written in Go.",
    "source_description": "KrakenD Community Edition: High-performance, stateless, declarative, API Gateway written in Go.",
@@ -1416,33 +1416,35 @@
    "rank": 37
   },
   {
-   "name": "agent-router",
-   "full_name": "theagentrouter/agent-router",
-   "slug": "theagentrouter-agent-router",
-   "url": "https://github.com/theagentrouter/agent-router",
-   "owner": "theagentrouter",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/314453756?v=4",
-   "stars": 2527,
-   "forks": 527,
-   "open_issues": 551,
-   "language": "Go",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T20:02:48Z",
-   "created_at": "2024-10-21T02:59:59Z",
-   "description": "Manages Unified Access to Generative AI Services built on Envoy Gateway",
-   "source_description": "Manages Unified Access to Generative AI Services built on Envoy Gateway",
+   "name": "AI-IAM",
+   "full_name": "huizhi-ai/AI-IAM",
+   "slug": "huizhi-ai-ai-iam",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "owner": "huizhi-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/369330504?v=4",
+   "stars": 186,
+   "forks": 11,
+   "open_issues": 13,
+   "language": "Java",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T10:44:41Z",
+   "created_at": "2026-12-16T08:59:17Z",
+   "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "source_description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
    "description_review": {},
    "topics": [
-    "ai",
-    "ai-gateway",
-    "api-gateway",
-    "envoy",
-    "envoyproxy",
-    "inference",
-    "kubernetes",
-    "llm"
+    "ai-agent",
+    "apisix",
+    "iam",
+    "litellm",
+    "mcp",
+    "oauth2",
+    "oidc",
+    "rbac",
+    "spring-boot",
+    "vue3"
    ],
-   "category": "Routers",
+   "category": "Self-Hosted Platforms",
    "momentum": 70,
    "rank": 38
   },
@@ -1454,7 +1456,7 @@
    "owner": "bestruirui",
    "owner_avatar": "https://avatars.githubusercontent.com/u/89796393?v=4",
    "stars": 2765,
-   "forks": 454,
+   "forks": 455,
    "open_issues": 22,
    "language": "TypeScript",
    "license": "AGPL-3.0",
@@ -1486,18 +1488,49 @@
    "rank": 39
   },
   {
+   "name": "agent-router",
+   "full_name": "theagentrouter/agent-router",
+   "slug": "theagentrouter-agent-router",
+   "url": "https://github.com/theagentrouter/agent-router",
+   "owner": "theagentrouter",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/314453756?v=4",
+   "stars": 2528,
+   "forks": 528,
+   "open_issues": 556,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-15T20:02:48Z",
+   "created_at": "2024-10-21T02:59:59Z",
+   "description": "Manages Unified Access to Generative AI Services built on Envoy Gateway",
+   "source_description": "Manages Unified Access to Generative AI Services built on Envoy Gateway",
+   "description_review": {},
+   "topics": [
+    "ai",
+    "ai-gateway",
+    "api-gateway",
+    "envoy",
+    "envoyproxy",
+    "inference",
+    "kubernetes",
+    "llm"
+   ],
+   "category": "Routers",
+   "momentum": 69,
+   "rank": 40
+  },
+  {
    "name": "9routerx",
    "full_name": "yanstd888/9routerx",
    "slug": "yanstd888-9routerx",
    "url": "https://github.com/yanstd888/9routerx",
    "owner": "yanstd888",
    "owner_avatar": "https://avatars.githubusercontent.com/u/259196357?v=4",
-   "stars": 374,
-   "forks": 200,
-   "open_issues": 3,
+   "stars": 380,
+   "forks": 201,
+   "open_issues": 11,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T01:07:49Z",
+   "pushed_at": "2026-12-16T19:16:56Z",
    "created_at": "2026-11-07T11:54:33Z",
    "description": "Self-hosted LLM gateway in one Go binary: 395 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
    "source_description": "Self-hosted LLM gateway in one Go binary: 395 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
@@ -1526,7 +1559,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 69,
-   "rank": 40
+   "rank": 41
   },
   {
    "name": "codex-proxy",
@@ -1535,9 +1568,9 @@
    "url": "https://github.com/icebear0828/codex-proxy",
    "owner": "icebear0828",
    "owner_avatar": "https://avatars.githubusercontent.com/u/63769498?v=4",
-   "stars": 1882,
+   "stars": 1883,
    "forks": 249,
-   "open_issues": 9,
+   "open_issues": 10,
    "language": "TypeScript",
    "license": "NOASSERTION",
    "pushed_at": "2026-12-13T06:18:54Z",
@@ -1548,7 +1581,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 68,
-   "rank": 41
+   "rank": 42
   },
   {
    "name": "llmgateway",
@@ -1557,12 +1590,12 @@
    "url": "https://github.com/theopenco/llmgateway",
    "owner": "theopenco",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211671860?v=4",
-   "stars": 1782,
+   "stars": 1783,
    "forks": 208,
-   "open_issues": 79,
+   "open_issues": 85,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T01:07:03Z",
+   "pushed_at": "2026-12-16T18:26:06Z",
    "created_at": "2025-04-12T18:37:18Z",
    "description": "Route, manage, and analyze your LLM requests across multiple providers with a unified API interface.",
    "source_description": "Route, manage, and analyze your LLM requests across multiple providers with a unified API interface.",
@@ -1590,44 +1623,6 @@
    ],
    "category": "Multi-Provider SDKs",
    "momentum": 68,
-   "rank": 42
-  },
-  {
-   "name": "zilla",
-   "full_name": "aklivity/zilla",
-   "slug": "aklivity-zilla",
-   "url": "https://github.com/aklivity/zilla",
-   "owner": "aklivity",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/79664355?v=4",
-   "stars": 1669,
-   "forks": 149,
-   "open_issues": 434,
-   "language": "Java",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T02:17:53Z",
-   "created_at": "2021-12-07T22:10:04Z",
-   "description": "🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-performance engine with shared security and observability.",
-   "source_description": "🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-performance engine with shared security and observability.",
-   "description_review": {},
-   "topics": [
-    "api-gateway",
-    "asyncapi",
-    "event-driven-architecture",
-    "event-stream-proxy",
-    "event-streaming",
-    "grpc",
-    "iot",
-    "kafka",
-    "kafka-proxy",
-    "mqtt",
-    "openapi",
-    "proxy",
-    "rest",
-    "server-sent-events",
-    "streaming-api"
-   ],
-   "category": "Observability Gateways",
-   "momentum": 68,
    "rank": 43
   },
   {
@@ -1639,10 +1634,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/273144823?v=4",
    "stars": 957,
    "forks": 8,
-   "open_issues": 1,
+   "open_issues": 0,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:35:40Z",
+   "pushed_at": "2026-12-16T15:15:58Z",
    "created_at": "2026-09-12T13:48:15Z",
    "description": "Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.",
    "source_description": "Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.",
@@ -1680,12 +1675,12 @@
    "url": "https://github.com/minhdevtry/agy-byom",
    "owner": "minhdevtry",
    "owner_avatar": "https://avatars.githubusercontent.com/u/296043886?v=4",
-   "stars": 174,
-   "forks": 55,
-   "open_issues": 11,
+   "stars": 180,
+   "forks": 56,
+   "open_issues": 8,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T02:17:35Z",
+   "pushed_at": "2026-12-16T07:01:29Z",
    "created_at": "2026-11-29T17:45:21Z",
    "description": "Bring your own model (BYOM/BYOK) to Google Antigravity: OpenRouter, DeepSeek, Anthropic, ChatGPT subscription, Ollama, vLLM in the model picker, Orchestrator/Executor and /swarm. One-command install, local gateway, no app patching. Linux/macOS/Windows.",
    "source_description": "Bring your own model (BYOM/BYOK) to Google Antigravity: OpenRouter, DeepSeek, Anthropic, ChatGPT subscription, Ollama, vLLM in the model picker, Orchestrator/Executor and /swarm. One-command install, local gateway, no app patching. Linux/macOS/Windows.",
@@ -1723,7 +1718,7 @@
    "url": "https://github.com/fuxicodex/Fuxi",
    "owner": "fuxicodex",
    "owner_avatar": "https://avatars.githubusercontent.com/u/292959175?v=4",
-   "stars": 3080,
+   "stars": 3081,
    "forks": 208,
    "open_issues": 2,
    "language": "Python",
@@ -1760,13 +1755,51 @@
    "rank": 46
   },
   {
+   "name": "zilla",
+   "full_name": "aklivity/zilla",
+   "slug": "aklivity-zilla",
+   "url": "https://github.com/aklivity/zilla",
+   "owner": "aklivity",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/79664355?v=4",
+   "stars": 1669,
+   "forks": 149,
+   "open_issues": 434,
+   "language": "Java",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-16T02:17:53Z",
+   "created_at": "2021-12-07T22:10:04Z",
+   "description": "🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-performance engine with shared security and observability.",
+   "source_description": "🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-performance engine with shared security and observability.",
+   "description_review": {},
+   "topics": [
+    "api-gateway",
+    "asyncapi",
+    "event-driven-architecture",
+    "event-stream-proxy",
+    "event-streaming",
+    "grpc",
+    "iot",
+    "kafka",
+    "kafka-proxy",
+    "mqtt",
+    "openapi",
+    "proxy",
+    "rest",
+    "server-sent-events",
+    "streaming-api"
+   ],
+   "category": "Observability Gateways",
+   "momentum": 67,
+   "rank": 47
+  },
+  {
    "name": "TokenHub",
    "full_name": "astaxie/TokenHub",
    "slug": "astaxie-tokenhub",
    "url": "https://github.com/astaxie/TokenHub",
    "owner": "astaxie",
    "owner_avatar": "https://avatars.githubusercontent.com/u/233907?v=4",
-   "stars": 1483,
+   "stars": 1485,
    "forks": 210,
    "open_issues": 71,
    "language": "Go",
@@ -1784,7 +1817,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 67,
-   "rank": 47
+   "rank": 48
   },
   {
    "name": "GoModel",
@@ -1794,11 +1827,11 @@
    "owner": "ENTERPILOT",
    "owner_avatar": "https://avatars.githubusercontent.com/u/226084853?v=4",
    "stars": 1472,
-   "forks": 168,
-   "open_issues": 194,
+   "forks": 169,
+   "open_issues": 197,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:33:08Z",
+   "pushed_at": "2026-12-16T16:04:12Z",
    "created_at": "2025-12-05T21:26:31Z",
    "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, cost tracking, intelligent routing, sticky sessions, failover, real-time logs and usage tracking. Prod ready.",
    "source_description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, cost tracking, intelligent routing, sticky sessions, failover, real-time logs and usage tracking. Prod ready.",
@@ -1823,50 +1856,41 @@
    ],
    "category": "Routers",
    "momentum": 67,
-   "rank": 48
+   "rank": 49
   },
   {
-   "name": "Free-LLM",
-   "full_name": "nejib1/Free-LLM",
-   "slug": "nejib1-free-llm",
-   "url": "https://github.com/nejib1/Free-LLM",
-   "owner": "nejib1",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/10485460?v=4",
-   "stars": 1347,
-   "forks": 190,
-   "open_issues": 4,
-   "language": "JavaScript",
+   "name": "litellm-agent-control-plane",
+   "full_name": "LiteLLM-Labs/litellm-agent-control-plane",
+   "slug": "litellm-labs-litellm-agent-control-plane",
+   "url": "https://github.com/LiteLLM-Labs/litellm-agent-control-plane",
+   "owner": "LiteLLM-Labs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/288467443?v=4",
+   "stars": 1349,
+   "forks": 151,
+   "open_issues": 41,
+   "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-16T03:00:05Z",
-   "created_at": "2026-02-13T14:11:27Z",
-   "description": "83 free LLM API providers & 480+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
-   "source_description": "83 free LLM API providers & 480+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+   "pushed_at": "2026-12-16T18:26:22Z",
+   "created_at": "2026-05-07T21:35:39Z",
+   "description": "1 place to call all your agents - OpenCode, Hermes, Claude Managed Agents, Cursor Agents API, DeepAgents.",
+   "source_description": "1 place to call all your agents - OpenCode, Hermes, Claude Managed Agents, Cursor Agents API, DeepAgents.",
    "description_review": {},
    "topics": [
-    "agent-skills",
+    "agent-builder",
+    "agent-builder-tools",
+    "agent-platform",
+    "agent-vault",
     "ai-gateway",
-    "awesome-list",
     "claude-code",
-    "coding-agents",
-    "cursor",
-    "deepseek",
-    "free-ai-api",
-    "free-api",
-    "free-api-keys",
-    "free-llm",
-    "free-llm-api",
-    "gemini-api",
-    "groq",
-    "llm",
-    "llm-api",
-    "llm-router",
-    "openai-compatible",
-    "openrouter",
-    "qwen"
+    "codex",
+    "codex-cli",
+    "litellm",
+    "litellm-ai-gateway",
+    "sandbox"
    ],
-   "category": "Routers",
+   "category": "Gateways & Proxies",
    "momentum": 67,
-   "rank": 49
+   "rank": 50
   },
   {
    "name": "qoder2api-hub",
@@ -1903,7 +1927,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 67,
-   "rank": 50
+   "rank": 51
   },
   {
    "name": "freellmapi-hub",
@@ -1913,7 +1937,7 @@
    "owner": "ForceCarpenterHearth",
    "owner_avatar": "https://avatars.githubusercontent.com/u/338477713?v=4",
    "stars": 218,
-   "forks": 151,
+   "forks": 150,
    "open_issues": 0,
    "language": "",
    "license": "",
@@ -1937,38 +1961,50 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 67,
-   "rank": 51
+   "rank": 52
   },
   {
-   "name": "uni-api",
-   "full_name": "yym68686/uni-api",
-   "slug": "yym68686-uni-api",
-   "url": "https://github.com/yym68686/uni-api",
-   "owner": "yym68686",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/31803242?v=4",
-   "stars": 1279,
-   "forks": 159,
-   "open_issues": 17,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T16:12:39Z",
-   "created_at": "2024-07-04T10:47:18Z",
-   "description": "This is a project that unifies the management of LLM APIs. It can call multiple backend services through a unified API interface, convert them to the OpenAI format uniformly, and support load balancing. Currently supported backend services include: OpenAI, Anthropic, DeepBricks, OpenRouter, Gemini, Vertex, etc.",
-   "source_description": "This is a project that unifies the management of LLM APIs. It can call multiple backend services through a unified API interface, convert them to the OpenAI format uniformly, and support load balancing. Currently supported backend services include: OpenAI, Anthropic, DeepBricks, OpenRouter, Gemini, Vertex, etc.",
+   "name": "Free-LLM",
+   "full_name": "nejib1/Free-LLM",
+   "slug": "nejib1-free-llm",
+   "url": "https://github.com/nejib1/Free-LLM",
+   "owner": "nejib1",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/10485460?v=4",
+   "stars": 1351,
+   "forks": 192,
+   "open_issues": 4,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T03:00:05Z",
+   "created_at": "2026-02-13T14:11:27Z",
+   "description": "83 free LLM API providers & 480+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+   "source_description": "83 free LLM API providers & 480+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
    "description_review": {},
    "topics": [
-    "aws",
-    "azure",
-    "claude",
-    "gemini",
-    "grok",
-    "openai",
-    "uni-api",
-    "vertex"
+    "agent-skills",
+    "ai-gateway",
+    "awesome-list",
+    "claude-code",
+    "coding-agents",
+    "cursor",
+    "deepseek",
+    "free-ai-api",
+    "free-api",
+    "free-api-keys",
+    "free-llm",
+    "free-llm-api",
+    "gemini-api",
+    "groq",
+    "llm",
+    "llm-api",
+    "llm-router",
+    "openai-compatible",
+    "openrouter",
+    "qwen"
    ],
-   "category": "Multi-Provider SDKs",
+   "category": "Routers",
    "momentum": 66,
-   "rank": 52
+   "rank": 53
   },
   {
    "name": "gemini-web2api-go",
@@ -1977,12 +2013,12 @@
    "url": "https://github.com/zexadev/gemini-web2api-go",
    "owner": "zexadev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/160208005?v=4",
-   "stars": 1278,
-   "forks": 238,
-   "open_issues": 29,
+   "stars": 1280,
+   "forks": 237,
+   "open_issues": 12,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-15T11:03:17Z",
+   "pushed_at": "2026-12-16T06:28:40Z",
    "created_at": "2026-05-29T10:23:52Z",
    "description": "Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cookie, strict_model (429 instead of a silent downgrade), cookie pool with auto-renewal, proxy pool, admin panel, image & video generation, single Go binary · 把 Gemini 网页反代成 OpenAI 兼容 / Gemini 原生 API，付费号 cookie 直接用 4 Argon",
    "source_description": "Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cookie, strict_model (429 instead of a silent downgrade), cookie pool with auto-renewal, proxy pool, admin panel, image & video generation, single Go binary · 把 Gemini 网页反代成 OpenAI 兼容 / Gemini 原生 API，付费号 cookie 直接用 4 Argon",
@@ -2011,7 +2047,38 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 66,
-   "rank": 53
+   "rank": 54
+  },
+  {
+   "name": "uni-api",
+   "full_name": "yym68686/uni-api",
+   "slug": "yym68686-uni-api",
+   "url": "https://github.com/yym68686/uni-api",
+   "owner": "yym68686",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/31803242?v=4",
+   "stars": 1278,
+   "forks": 159,
+   "open_issues": 17,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T12:34:21Z",
+   "created_at": "2024-07-04T10:47:18Z",
+   "description": "This is a project that unifies the management of LLM APIs. It can call multiple backend services through a unified API interface, convert them to the OpenAI format uniformly, and support load balancing. Currently supported backend services include: OpenAI, Anthropic, DeepBricks, OpenRouter, Gemini, Vertex, etc.",
+   "source_description": "This is a project that unifies the management of LLM APIs. It can call multiple backend services through a unified API interface, convert them to the OpenAI format uniformly, and support load balancing. Currently supported backend services include: OpenAI, Anthropic, DeepBricks, OpenRouter, Gemini, Vertex, etc.",
+   "description_review": {},
+   "topics": [
+    "aws",
+    "azure",
+    "claude",
+    "gemini",
+    "grok",
+    "openai",
+    "uni-api",
+    "vertex"
+   ],
+   "category": "Multi-Provider SDKs",
+   "momentum": 66,
+   "rank": 55
   },
   {
    "name": "prismor",
@@ -2022,10 +2089,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/236515725?v=4",
    "stars": 1223,
    "forks": 139,
-   "open_issues": 64,
+   "open_issues": 60,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:00:13Z",
+   "pushed_at": "2026-12-16T17:09:45Z",
    "created_at": "2026-02-20T16:43:19Z",
    "description": "Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
    "source_description": "Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
@@ -2054,7 +2121,7 @@
    ],
    "category": "Observability Gateways",
    "momentum": 66,
-   "rank": 54
+   "rank": 56
   },
   {
    "name": "copilot-api",
@@ -2063,12 +2130,12 @@
    "url": "https://github.com/caozhiyuan/copilot-api",
    "owner": "caozhiyuan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3415285?v=4",
-   "stars": 1156,
-   "forks": 267,
+   "stars": 1158,
+   "forks": 268,
    "open_issues": 0,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T13:37:06Z",
+   "pushed_at": "2026-12-16T12:58:19Z",
    "created_at": "2025-08-20T06:18:02Z",
    "description": "Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copilot, Codex, xAI, Gemini & third-party providers via OpenAI, Anthropic, and Gemini APIs.",
    "source_description": "Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copilot, Codex, xAI, Gemini & third-party providers via OpenAI, Anthropic, and Gemini APIs.",
@@ -2087,7 +2154,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 66,
-   "rank": 55
+   "rank": 57
   },
   {
    "name": "otari",
@@ -2096,12 +2163,12 @@
    "url": "https://github.com/mozilla-ai/otari",
    "owner": "mozilla-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/129804596?v=4",
-   "stars": 1117,
-   "forks": 167,
-   "open_issues": 261,
+   "stars": 1122,
+   "forks": 170,
+   "open_issues": 269,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:16:06Z",
+   "pushed_at": "2026-12-16T19:42:48Z",
    "created_at": "2026-04-02T09:42:10Z",
    "description": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
    "source_description": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
@@ -2129,7 +2196,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 66,
-   "rank": 56
+   "rank": 58
   },
   {
    "name": "VidRouteBench",
@@ -2164,7 +2231,7 @@
    ],
    "category": "Routers",
    "momentum": 66,
-   "rank": 57
+   "rank": 59
   },
   {
    "name": "AutoMode",
@@ -2205,7 +2272,48 @@
    ],
    "category": "Routers",
    "momentum": 66,
-   "rank": 58
+   "rank": 60
+  },
+  {
+   "name": "multimodels-nodejs-script",
+   "full_name": "MultipleAIModels/multimodels-nodejs-script",
+   "slug": "multipleaimodels-multimodels-nodejs-script",
+   "url": "https://github.com/MultipleAIModels/multimodels-nodejs-script",
+   "owner": "MultipleAIModels",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/366417142?v=4",
+   "stars": 90,
+   "forks": 18,
+   "open_issues": 0,
+   "language": "Shell",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T13:45:15Z",
+   "created_at": "2026-12-08T09:07:25Z",
+   "description": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents, and custom workflows.",
+   "source_description": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents, and custom workflows.",
+   "description_review": {},
+   "topics": [
+    "abliterated-models",
+    "abliteration",
+    "ai-api",
+    "ai-inference",
+    "ai-models",
+    "developer-tools",
+    "generative-ai",
+    "llm-api",
+    "multi-model-api",
+    "open-source-ai",
+    "open-weight-models",
+    "openai-compatible",
+    "uncensored-ai-api",
+    "uncensored-ai-models",
+    "uncensored-ai-tools",
+    "uncensored-api",
+    "uncensored-llm-2026",
+    "uncensored-model"
+   ],
+   "category": "Multi-Provider SDKs",
+   "momentum": 66,
+   "rank": 61
   },
   {
    "name": "openclaw-termux",
@@ -2214,7 +2322,7 @@
    "url": "https://github.com/mithun50/openclaw-termux",
    "owner": "mithun50",
    "owner_avatar": "https://avatars.githubusercontent.com/u/99024517?v=4",
-   "stars": 1767,
+   "stars": 1768,
    "forks": 264,
    "open_issues": 20,
    "language": "Dart",
@@ -2236,7 +2344,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 65,
-   "rank": 59
+   "rank": 62
   },
   {
    "name": "CliRelay",
@@ -2245,9 +2353,9 @@
    "url": "https://github.com/kittors/CliRelay",
    "owner": "kittors",
    "owner_avatar": "https://avatars.githubusercontent.com/u/44192482?v=4",
-   "stars": 1082,
-   "forks": 141,
-   "open_issues": 24,
+   "stars": 1084,
+   "forks": 142,
+   "open_issues": 26,
    "language": "Go",
    "license": "MIT",
    "pushed_at": "2026-12-13T10:22:49Z",
@@ -2271,7 +2379,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 65,
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "FREELLM_INSTALL",
@@ -2293,7 +2401,7 @@
    "topics": [],
    "category": "Routers",
    "momentum": 65,
-   "rank": 61
+   "rank": 64
   },
   {
    "name": "magpie-remote",
@@ -2302,7 +2410,7 @@
    "url": "https://github.com/zxfccmm4/magpie-remote",
    "owner": "zxfccmm4",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17553115?v=4",
-   "stars": 153,
+   "stars": 154,
    "forks": 14,
    "open_issues": 1,
    "language": "Swift",
@@ -2330,48 +2438,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 65,
-   "rank": 62
-  },
-  {
-   "name": "multimodels-nodejs-script",
-   "full_name": "MultipleAIModels/multimodels-nodejs-script",
-   "slug": "multipleaimodels-multimodels-nodejs-script",
-   "url": "https://github.com/MultipleAIModels/multimodels-nodejs-script",
-   "owner": "MultipleAIModels",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/366417142?v=4",
-   "stars": 91,
-   "forks": 18,
-   "open_issues": 0,
-   "language": "Shell",
-   "license": "MIT",
-   "pushed_at": "2026-12-11T16:30:16Z",
-   "created_at": "2026-12-08T09:07:25Z",
-   "description": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents, and custom workflows.",
-   "source_description": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents, and custom workflows.",
-   "description_review": {},
-   "topics": [
-    "abliterated-models",
-    "abliteration",
-    "ai-api",
-    "ai-inference",
-    "ai-models",
-    "developer-tools",
-    "generative-ai",
-    "llm-api",
-    "multi-model-api",
-    "open-source-ai",
-    "open-weight-models",
-    "openai-compatible",
-    "uncensored-ai-api",
-    "uncensored-ai-models",
-    "uncensored-ai-tools",
-    "uncensored-api",
-    "uncensored-llm-2026",
-    "uncensored-model"
-   ],
-   "category": "Multi-Provider SDKs",
-   "momentum": 65,
-   "rank": 63
+   "rank": 65
   },
   {
    "name": "Agora",
@@ -2380,12 +2447,12 @@
    "url": "https://github.com/newo-ether/Agora",
    "owner": "newo-ether",
    "owner_avatar": "https://avatars.githubusercontent.com/u/173235011?v=4",
-   "stars": 789,
-   "forks": 143,
-   "open_issues": 116,
+   "stars": 790,
+   "forks": 145,
+   "open_issues": 118,
    "language": "Kotlin",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-16T02:57:50Z",
+   "pushed_at": "2026-12-16T06:19:42Z",
    "created_at": "2026-02-21T10:38:33Z",
    "description": "Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.",
    "source_description": "Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.",
@@ -2393,7 +2460,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 64,
-   "rank": 64
+   "rank": 66
   },
   {
    "name": "smg",
@@ -2402,12 +2469,12 @@
    "url": "https://github.com/smg-project/smg",
    "owner": "smg-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/290860512?v=4",
-   "stars": 779,
+   "stars": 781,
    "forks": 251,
-   "open_issues": 679,
+   "open_issues": 690,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:41:56Z",
+   "pushed_at": "2026-12-16T19:53:13Z",
    "created_at": "2025-11-22T05:17:14Z",
    "description": "Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, chat history, tokenization caching, Responses API, embeddings, WASM plugins, MCP, and multi-tenant auth.",
    "source_description": "Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, chat history, tokenization caching, Responses API, embeddings, WASM plugins, MCP, and multi-tenant auth.",
@@ -2433,7 +2500,7 @@
    ],
    "category": "Routers",
    "momentum": 64,
-   "rank": 65
+   "rank": 67
   },
   {
    "name": "ThinkWatch",
@@ -2476,7 +2543,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 64,
-   "rank": 66
+   "rank": 68
   },
   {
    "name": "coregold-usdt-vcc-llm-agora-multi-model-council-api-billing-guide",
@@ -2485,7 +2552,7 @@
    "url": "https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-llm-agora-multi-model-council-api-billing-guide",
    "owner": "jailsonbronk21-sketch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/328973013?v=4",
-   "stars": 68,
+   "stars": 78,
    "forks": 0,
    "open_issues": 0,
    "language": "",
@@ -2508,7 +2575,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 64,
-   "rank": 67
+   "rank": 69
   },
   {
    "name": "Uncensored-AI-API",
@@ -2517,7 +2584,7 @@
    "url": "https://github.com/Anil-matcha/Uncensored-AI-API",
    "owner": "Anil-matcha",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
-   "stars": 1520,
+   "stars": 1521,
    "forks": 331,
    "open_issues": 0,
    "language": "",
@@ -2551,7 +2618,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 63,
-   "rank": 68
+   "rank": 70
   },
   {
    "name": "NyaProxy",
@@ -2584,7 +2651,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 63,
-   "rank": 69
+   "rank": 71
   },
   {
    "name": "NadirClaw",
@@ -2627,7 +2694,240 @@
    ],
    "category": "Routers",
    "momentum": 63,
-   "rank": 70
+   "rank": 72
+  },
+  {
+   "name": "Lynkr",
+   "full_name": "Fast-Editor/Lynkr",
+   "slug": "fast-editor-lynkr",
+   "url": "https://github.com/Fast-Editor/Lynkr",
+   "owner": "Fast-Editor",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/249706325?v=4",
+   "stars": 648,
+   "forks": 79,
+   "open_issues": 6,
+   "language": "JavaScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T19:43:41Z",
+   "created_at": "2025-12-03T22:50:02Z",
+   "description": "Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.",
+   "source_description": "Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.",
+   "description_review": {},
+   "topics": [
+    "agents",
+    "ai",
+    "ai-gateway",
+    "claude",
+    "claudecode",
+    "code-assistant",
+    "code-generation",
+    "cursor",
+    "databricks",
+    "developer-tools",
+    "llamacpp",
+    "llm",
+    "llm-gateway",
+    "llm-proxy",
+    "llm-router",
+    "llmops",
+    "mcp",
+    "ollama",
+    "prompt-caching",
+    "self-hosted"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 63,
+   "rank": 73
+  },
+  {
+   "name": "dario",
+   "full_name": "askalf/dario",
+   "slug": "askalf-dario",
+   "url": "https://github.com/askalf/dario",
+   "owner": "askalf",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/263217947?v=4",
+   "stars": 604,
+   "forks": 83,
+   "open_issues": 13,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T19:13:00Z",
+   "created_at": "2026-04-08T16:08:01Z",
+   "description": "One local endpoint for Claude Code, Grok Build, Cline, Aider, Codex CLI and the SDKs, on the Claude and ChatGPT plans you already pay for, plus API keys. Both plans get a fallback chain you configure and a ledger of who paid. A Grok plan can be added alongside them, for /v1/chat/completions only. Zero runtime dependencies.",
+   "source_description": "One local endpoint for Claude Code, Grok Build, Cline, Aider, Codex CLI and the SDKs, on the Claude and ChatGPT plans you already pay for, plus API keys. Both plans get a fallback chain you configure and a ledger of who paid. A Grok plan can be added alongside them, for /v1/chat/completions only. Zero runtime dependencies.",
+   "description_review": {},
+   "topics": [
+    "agent-sdk",
+    "ai-gateway",
+    "aider",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "claude-code-proxy",
+    "claude-max",
+    "cline",
+    "codex",
+    "cursor",
+    "litellm",
+    "llm-proxy",
+    "llm-router",
+    "openai",
+    "openai-compat",
+    "openrouter",
+    "prometheus",
+    "usage-tracking"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 63,
+   "rank": 74
+  },
+  {
+   "name": "neutrino",
+   "full_name": "iffiX/neutrino",
+   "slug": "iffix-neutrino",
+   "url": "https://github.com/iffiX/neutrino",
+   "owner": "iffiX",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/17508457?v=4",
+   "stars": 466,
+   "forks": 26,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T19:10:40Z",
+   "created_at": "2026-08-30T03:41:52Z",
+   "description": "Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.",
+   "source_description": "Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.",
+   "description_review": {},
+   "topics": [
+    "ai-coding",
+    "ai-gateway",
+    "ai-tools",
+    "claude-code",
+    "cliproxyapi",
+    "coding-agent",
+    "control-panel",
+    "easytier",
+    "frp",
+    "llm-gateway",
+    "local-llm",
+    "netbird",
+    "ollama",
+    "one-click-deploy",
+    "opencode",
+    "remote-access",
+    "remote-desktop",
+    "remote-development",
+    "selfhosted",
+    "wayland"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 63,
+   "rank": 75
+  },
+  {
+   "name": "antirion",
+   "full_name": "eliasbiondo/antirion",
+   "slug": "eliasbiondo-antirion",
+   "url": "https://github.com/eliasbiondo/antirion",
+   "owner": "eliasbiondo",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/64558682?v=4",
+   "stars": 431,
+   "forks": 21,
+   "open_issues": 74,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-21T11:33:43Z",
+   "created_at": "2026-10-17T21:43:39Z",
+   "description": "🕷️ The fastest open-source AI Gateway and LLM Gateway — one binary with built-in console to route, secure, budget and observe every LLM call across OpenAI, Anthropic, Gemini, Bedrock and more.",
+   "source_description": "🕷️ The fastest open-source AI Gateway and LLM Gateway — one binary with built-in console to route, secure, budget and observe every LLM call across OpenAI, Anthropic, Gemini, Bedrock and more.",
+   "description_review": {},
+   "topics": [
+    "a2a",
+    "ai-gateway",
+    "anthropic",
+    "api-gateway",
+    "bifrost-alternative",
+    "guardrails",
+    "litellm-alternative",
+    "llm",
+    "llm-gateway",
+    "llm-proxy",
+    "mcp",
+    "mcp-gateway",
+    "observability",
+    "openai",
+    "openai-proxy",
+    "rate-limiting",
+    "rust",
+    "self-hosted"
+   ],
+   "category": "Observability Gateways",
+   "momentum": 63,
+   "rank": 76
+  },
+  {
+   "name": "9router-pro",
+   "full_name": "giienew/9router-pro",
+   "slug": "giienew-9router-pro",
+   "url": "https://github.com/giienew/9router-pro",
+   "owner": "giienew",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/76420703?v=4",
+   "stars": 145,
+   "forks": 35,
+   "open_issues": 2,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T16:44:32Z",
+   "created_at": "2026-10-20T23:31:31Z",
+   "description": "9Router — Pro edition of 9Router with Prompt Injection (system prompt or chat script per global / API key / model), per-key token quotas, accent themes and an optimized dashboard.",
+   "source_description": "9Router — Pro edition of 9Router with Prompt Injection (system prompt or chat script per global / API key / model), per-key token quotas, accent themes and an optimized dashboard.",
+   "description_review": {},
+   "topics": [
+    "9router",
+    "ai-gateway",
+    "llm-router",
+    "nextjs",
+    "openai-compatible",
+    "prompt-injection",
+    "self-hosted",
+    "system-prompt"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 63,
+   "rank": 77
+  },
+  {
+   "name": "paritok-4b-v1",
+   "full_name": "Paritok-official/paritok-4b-v1",
+   "slug": "paritok-official-paritok-4b-v1",
+   "url": "https://github.com/Paritok-official/paritok-4b-v1",
+   "owner": "Paritok-official",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/272379587?v=4",
+   "stars": 1418,
+   "forks": 137,
+   "open_issues": 8,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-17T21:08:11Z",
+   "created_at": "2026-07-15T10:23:15Z",
+   "description": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source code-native 4B model. Drop-in for Claude Code, Cursor, Codex, OpenHands, and any BASE_URL agent.",
+   "source_description": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source code-native 4B model. Drop-in for Claude Code, Cursor, Codex, OpenHands, and any BASE_URL agent.",
+   "description_review": {},
+   "topics": [
+    "agentic-coding",
+    "ai",
+    "ai-agents",
+    "ai-coding",
+    "ai-infrastructure",
+    "developer-tools",
+    "llm-gateway",
+    "llms",
+    "token-optimization"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 62,
+   "rank": 78
   },
   {
    "name": "casbin-gateway",
@@ -2669,198 +2969,8 @@
     "token-usage"
    ],
    "category": "Gateways & Proxies",
-   "momentum": 63,
-   "rank": 71
-  },
-  {
-   "name": "Lynkr",
-   "full_name": "Fast-Editor/Lynkr",
-   "slug": "fast-editor-lynkr",
-   "url": "https://github.com/Fast-Editor/Lynkr",
-   "owner": "Fast-Editor",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/249706325?v=4",
-   "stars": 647,
-   "forks": 79,
-   "open_issues": 6,
-   "language": "JavaScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:41:59Z",
-   "created_at": "2025-12-03T22:50:02Z",
-   "description": "Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.",
-   "source_description": "Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.",
-   "description_review": {},
-   "topics": [
-    "agents",
-    "ai",
-    "ai-gateway",
-    "claude",
-    "claudecode",
-    "code-assistant",
-    "code-generation",
-    "cursor",
-    "databricks",
-    "developer-tools",
-    "llamacpp",
-    "llm",
-    "llm-gateway",
-    "llm-proxy",
-    "llm-router",
-    "llmops",
-    "mcp",
-    "ollama",
-    "prompt-caching",
-    "self-hosted"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 63,
-   "rank": 72
-  },
-  {
-   "name": "dario",
-   "full_name": "askalf/dario",
-   "slug": "askalf-dario",
-   "url": "https://github.com/askalf/dario",
-   "owner": "askalf",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/263217947?v=4",
-   "stars": 604,
-   "forks": 83,
-   "open_issues": 11,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-16T03:43:25Z",
-   "created_at": "2026-04-08T16:08:01Z",
-   "description": "One local endpoint for Claude Code, Grok Build, Cline, Aider, Codex CLI and the SDKs, on the Claude and ChatGPT plans you already pay for, plus API keys. Both plans get a fallback chain you configure and a ledger of who paid. A Grok plan can be added alongside them, for /v1/chat/completions only. Zero runtime dependencies.",
-   "source_description": "One local endpoint for Claude Code, Grok Build, Cline, Aider, Codex CLI and the SDKs, on the Claude and ChatGPT plans you already pay for, plus API keys. Both plans get a fallback chain you configure and a ledger of who paid. A Grok plan can be added alongside them, for /v1/chat/completions only. Zero runtime dependencies.",
-   "description_review": {},
-   "topics": [
-    "agent-sdk",
-    "ai-gateway",
-    "aider",
-    "anthropic",
-    "chatgpt",
-    "claude",
-    "claude-code",
-    "claude-code-proxy",
-    "claude-max",
-    "cline",
-    "codex",
-    "cursor",
-    "litellm",
-    "llm-proxy",
-    "llm-router",
-    "openai",
-    "openai-compat",
-    "openrouter",
-    "prometheus",
-    "usage-tracking"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 63,
-   "rank": 73
-  },
-  {
-   "name": "antirion",
-   "full_name": "eliasbiondo/antirion",
-   "slug": "eliasbiondo-antirion",
-   "url": "https://github.com/eliasbiondo/antirion",
-   "owner": "eliasbiondo",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/64558682?v=4",
-   "stars": 431,
-   "forks": 21,
-   "open_issues": 73,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-21T11:33:43Z",
-   "created_at": "2026-10-17T21:43:39Z",
-   "description": "🕷️ The fastest open-source AI Gateway and LLM Gateway — one binary with built-in console to route, secure, budget and observe every LLM call across OpenAI, Anthropic, Gemini, Bedrock and more.",
-   "source_description": "🕷️ The fastest open-source AI Gateway and LLM Gateway — one binary with built-in console to route, secure, budget and observe every LLM call across OpenAI, Anthropic, Gemini, Bedrock and more.",
-   "description_review": {},
-   "topics": [
-    "a2a",
-    "ai-gateway",
-    "anthropic",
-    "api-gateway",
-    "bifrost-alternative",
-    "guardrails",
-    "litellm-alternative",
-    "llm",
-    "llm-gateway",
-    "llm-proxy",
-    "mcp",
-    "mcp-gateway",
-    "observability",
-    "openai",
-    "openai-proxy",
-    "rate-limiting",
-    "rust",
-    "self-hosted"
-   ],
-   "category": "Observability Gateways",
-   "momentum": 63,
-   "rank": 74
-  },
-  {
-   "name": "9router-pro",
-   "full_name": "giienew/9router-pro",
-   "slug": "giienew-9router-pro",
-   "url": "https://github.com/giienew/9router-pro",
-   "owner": "giienew",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/76420703?v=4",
-   "stars": 143,
-   "forks": 35,
-   "open_issues": 2,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-15T19:06:44Z",
-   "created_at": "2026-10-20T23:31:31Z",
-   "description": "9Router — Pro edition of 9Router with Prompt Injection (system prompt or chat script per global / API key / model), per-key token quotas, accent themes and an optimized dashboard.",
-   "source_description": "9Router — Pro edition of 9Router with Prompt Injection (system prompt or chat script per global / API key / model), per-key token quotas, accent themes and an optimized dashboard.",
-   "description_review": {},
-   "topics": [
-    "9router",
-    "ai-gateway",
-    "llm-router",
-    "nextjs",
-    "openai-compatible",
-    "prompt-injection",
-    "self-hosted",
-    "system-prompt"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 63,
-   "rank": 75
-  },
-  {
-   "name": "paritok-4b-v1",
-   "full_name": "Paritok-official/paritok-4b-v1",
-   "slug": "paritok-official-paritok-4b-v1",
-   "url": "https://github.com/Paritok-official/paritok-4b-v1",
-   "owner": "Paritok-official",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/272379587?v=4",
-   "stars": 1418,
-   "forks": 137,
-   "open_issues": 8,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-17T21:08:11Z",
-   "created_at": "2026-07-15T10:23:15Z",
-   "description": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source code-native 4B model. Drop-in for Claude Code, Cursor, Codex, OpenHands, and any BASE_URL agent.",
-   "source_description": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source code-native 4B model. Drop-in for Claude Code, Cursor, Codex, OpenHands, and any BASE_URL agent.",
-   "description_review": {},
-   "topics": [
-    "agentic-coding",
-    "ai",
-    "ai-agents",
-    "ai-coding",
-    "ai-infrastructure",
-    "developer-tools",
-    "llm-gateway",
-    "llms",
-    "token-optimization"
-   ],
-   "category": "Gateways & Proxies",
    "momentum": 62,
-   "rank": 76
+   "rank": 79
   },
   {
    "name": "redcell",
@@ -2869,12 +2979,12 @@
    "url": "https://github.com/martian56/redcell",
    "owner": "martian56",
    "owner_avatar": "https://avatars.githubusercontent.com/u/150589141?v=4",
-   "stars": 525,
+   "stars": 524,
    "forks": 125,
    "open_issues": 59,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-14T02:54:46Z",
+   "pushed_at": "2026-12-16T08:15:54Z",
    "created_at": "2026-08-02T10:49:51Z",
    "description": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph plan/act engine, provider-agnostic models via LiteLLM, PDF/JSON/SARIF output. FastAPI + React.",
    "source_description": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph plan/act engine, provider-agnostic models via LiteLLM, PDF/JSON/SARIF output. FastAPI + React.",
@@ -2903,7 +3013,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 62,
-   "rank": 77
+   "rank": 80
   },
   {
    "name": "TokenRouter",
@@ -2912,12 +3022,12 @@
    "url": "https://github.com/TokenFlux/TokenRouter",
    "owner": "TokenFlux",
    "owner_avatar": "https://avatars.githubusercontent.com/u/276380591?v=4",
-   "stars": 481,
+   "stars": 483,
    "forks": 84,
    "open_issues": 17,
    "language": "Go",
    "license": "LGPL-3.0",
-   "pushed_at": "2026-12-15T22:21:47Z",
+   "pushed_at": "2026-12-16T10:42:59Z",
    "created_at": "2026-04-15T18:14:36Z",
    "description": "tokenrouter is the next generation llm gateway",
    "source_description": "tokenrouter is the next generation llm gateway",
@@ -2925,50 +3035,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 62,
-   "rank": 78
-  },
-  {
-   "name": "neutrino",
-   "full_name": "iffiX/neutrino",
-   "slug": "iffix-neutrino",
-   "url": "https://github.com/iffiX/neutrino",
-   "owner": "iffiX",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/17508457?v=4",
-   "stars": 433,
-   "forks": 24,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-13T04:54:37Z",
-   "created_at": "2026-08-30T03:41:52Z",
-   "description": "Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.",
-   "source_description": "Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.",
-   "description_review": {},
-   "topics": [
-    "ai-coding",
-    "ai-gateway",
-    "ai-tools",
-    "claude-code",
-    "cliproxyapi",
-    "coding-agent",
-    "control-panel",
-    "easytier",
-    "frp",
-    "llm-gateway",
-    "local-llm",
-    "netbird",
-    "ollama",
-    "one-click-deploy",
-    "opencode",
-    "remote-access",
-    "remote-desktop",
-    "remote-development",
-    "selfhosted",
-    "wayland"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 62,
-   "rank": 79
+   "rank": 81
   },
   {
    "name": "TrustGate",
@@ -2979,10 +3046,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/176712233?v=4",
    "stars": 61,
    "forks": 7,
-   "open_issues": 11,
+   "open_issues": 7,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T16:24:01Z",
+   "pushed_at": "2026-12-16T18:05:56Z",
    "created_at": "2026-11-24T21:16:22Z",
    "description": "Open-source AI gateway for LLM and agent traffic — multi-provider routing, guardrails, semantic caching and MCP support. Written in Go.",
    "source_description": "Open-source AI gateway for LLM and agent traffic — multi-provider routing, guardrails, semantic caching and MCP support. Written in Go.",
@@ -3007,7 +3074,7 @@
    ],
    "category": "Routers",
    "momentum": 62,
-   "rank": 80
+   "rank": 82
   },
   {
    "name": "free-model-rotation-skill-for-ai-agents",
@@ -3046,7 +3113,7 @@
    ],
    "category": "Routers",
    "momentum": 62,
-   "rank": 81
+   "rank": 83
   },
   {
    "name": "OpenABCode",
@@ -3055,7 +3122,7 @@
    "url": "https://github.com/matrixmapai/OpenABCode",
    "owner": "matrixmapai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/297162317?v=4",
-   "stars": 483,
+   "stars": 484,
    "forks": 8,
    "open_issues": 18,
    "language": "TypeScript",
@@ -3083,7 +3150,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 61,
-   "rank": 82
+   "rank": 84
   },
   {
    "name": "ccLoad",
@@ -3097,7 +3164,7 @@
    "open_issues": 2,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-16T00:01:58Z",
+   "pushed_at": "2026-12-16T09:35:36Z",
    "created_at": "2025-09-08T11:10:18Z",
    "description": "Self-hosted AI API gateway for Claude Code, Codex and Gemini: pool API keys and subscription accounts behind one endpoint with failover, protocol conversion and cost tracking.",
    "source_description": "Self-hosted AI API gateway for Claude Code, Codex and Gemini: pool API keys and subscription accounts behind one endpoint with failover, protocol conversion and cost tracking.",
@@ -3126,41 +3193,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 61,
-   "rank": 83
-  },
-  {
-   "name": "openguardrails",
-   "full_name": "openguardrails/openguardrails",
-   "slug": "openguardrails-openguardrails",
-   "url": "https://github.com/openguardrails/openguardrails",
-   "owner": "openguardrails",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/239087322?v=4",
-   "stars": 380,
-   "forks": 66,
-   "open_issues": 1,
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T01:27:00Z",
-   "created_at": "2025-10-22T12:03:01Z",
-   "description": "Open-source guardrails for any AI agent. Write a policy once. Enforce it across your agents, tools, and workflows. Manage the fastest AI gateway, guardrails, tool permissions, sandboxes and endpoint agents in one console.",
-   "source_description": "Open-source guardrails for any AI agent. Write a policy once. Enforce it across your agents, tools, and workflows. Manage the fastest AI gateway, guardrails, tool permissions, sandboxes and endpoint agents in one console.",
-   "description_review": {},
-   "topics": [
-    "agent-gateway",
-    "agent-permissions",
-    "agent-sandbox",
-    "ai-agents",
-    "ai-guardrails",
-    "ai-security",
-    "llm-gateway",
-    "mcp-gateway",
-    "privacy-vault",
-    "prompt-injection",
-    "secrets-vault"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 61,
-   "rank": 84
+   "rank": 85
   },
   {
    "name": "decision-cascade",
@@ -3169,7 +3202,7 @@
    "url": "https://github.com/slavabars/decision-cascade",
    "owner": "slavabars",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8806252?v=4",
-   "stars": 124,
+   "stars": 123,
    "forks": 5,
    "open_issues": 0,
    "language": "Python",
@@ -3203,7 +3236,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 61,
-   "rank": 85
+   "rank": 86
   },
   {
    "name": "model-relay",
@@ -3233,7 +3266,7 @@
    ],
    "category": "Routers",
    "momentum": 61,
-   "rank": 86
+   "rank": 87
   },
   {
    "name": "dsh-submodel",
@@ -3275,7 +3308,7 @@
    ],
    "category": "Routers",
    "momentum": 61,
-   "rank": 87
+   "rank": 88
   },
   {
    "name": "zzz-api",
@@ -3284,7 +3317,7 @@
    "url": "https://github.com/xing61/zzz-api",
    "owner": "xing61",
    "owner_avatar": "https://avatars.githubusercontent.com/u/38256442?v=4",
-   "stars": 996,
+   "stars": 998,
    "forks": 84,
    "open_issues": 1,
    "language": "",
@@ -3315,7 +3348,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 60,
-   "rank": 88
+   "rank": 89
   },
   {
    "name": "LLM-API-Key-Proxy",
@@ -3343,7 +3376,41 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 60,
-   "rank": 89
+   "rank": 90
+  },
+  {
+   "name": "openguardrails",
+   "full_name": "openguardrails/openguardrails",
+   "slug": "openguardrails-openguardrails",
+   "url": "https://github.com/openguardrails/openguardrails",
+   "owner": "openguardrails",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/239087322?v=4",
+   "stars": 380,
+   "forks": 67,
+   "open_issues": 1,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T01:27:00Z",
+   "created_at": "2025-10-22T12:03:01Z",
+   "description": "Open-source guardrails for any AI agent. Write a policy once. Enforce it across your agents, tools, and workflows. Manage the fastest AI gateway, guardrails, tool permissions, sandboxes and endpoint agents in one console.",
+   "source_description": "Open-source guardrails for any AI agent. Write a policy once. Enforce it across your agents, tools, and workflows. Manage the fastest AI gateway, guardrails, tool permissions, sandboxes and endpoint agents in one console.",
+   "description_review": {},
+   "topics": [
+    "agent-gateway",
+    "agent-permissions",
+    "agent-sandbox",
+    "ai-agents",
+    "ai-guardrails",
+    "ai-security",
+    "llm-gateway",
+    "mcp-gateway",
+    "privacy-vault",
+    "prompt-injection",
+    "secrets-vault"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 60,
+   "rank": 91
   },
   {
    "name": "yolorouter",
@@ -3352,7 +3419,7 @@
    "url": "https://github.com/yolorouter/yolorouter",
    "owner": "yolorouter",
    "owner_avatar": "https://avatars.githubusercontent.com/u/287578779?v=4",
-   "stars": 379,
+   "stars": 380,
    "forks": 6,
    "open_issues": 1,
    "language": "Go",
@@ -3376,7 +3443,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 60,
-   "rank": 90
+   "rank": 92
   },
   {
    "name": "kiro2cc-proxy",
@@ -3385,7 +3452,7 @@
    "url": "https://github.com/TsinHzl/kiro2cc-proxy",
    "owner": "TsinHzl",
    "owner_avatar": "https://avatars.githubusercontent.com/u/9133239?v=4",
-   "stars": 369,
+   "stars": 370,
    "forks": 64,
    "open_issues": 0,
    "language": "Rust",
@@ -3408,7 +3475,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 60,
-   "rank": 91
+   "rank": 93
   },
   {
    "name": "antigravity-add-model",
@@ -3417,12 +3484,12 @@
    "url": "https://github.com/vahapogut/antigravity-add-model",
    "owner": "vahapogut",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110431024?v=4",
-   "stars": 334,
+   "stars": 335,
    "forks": 92,
-   "open_issues": 2,
+   "open_issues": 3,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T00:18:15Z",
+   "pushed_at": "2026-12-16T17:55:17Z",
    "created_at": "2026-05-20T16:02:44Z",
    "description": "Proxy patch for Google Antigravity that intercepts internal Cloud Code API and adds support for OpenAI, Claude, Ollama, Gemini and any custom LLM provider.",
    "source_description": "Proxy patch for Google Antigravity that intercepts internal Cloud Code API and adds support for OpenAI, Claude, Ollama, Gemini and any custom LLM provider.",
@@ -3450,7 +3517,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 60,
-   "rank": 92
+   "rank": 94
   },
   {
    "name": "gproxy",
@@ -3459,12 +3526,12 @@
    "url": "https://github.com/LeenHawk/gproxy",
    "owner": "LeenHawk",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127599173?v=4",
-   "stars": 322,
-   "forks": 59,
+   "stars": 323,
+   "forks": 60,
    "open_issues": 10,
    "language": "Rust",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-15T22:57:43Z",
+   "pushed_at": "2026-12-16T14:15:23Z",
    "created_at": "2026-02-01T09:42:21Z",
    "description": "gproxy is a Rust-based multi-channel LLM proxy that exposes OpenAI / Claude / Gemini-style APIs through a unified gateway, with a built-in admin console, user/key management, and request/usage auditing.",
    "source_description": "gproxy is a Rust-based multi-channel LLM proxy that exposes OpenAI / Claude / Gemini-style APIs through a unified gateway, with a built-in admin console, user/key management, and request/usage auditing.",
@@ -3477,7 +3544,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 60,
-   "rank": 93
+   "rank": 95
   },
   {
    "name": "free-ai-models",
@@ -3486,12 +3553,12 @@
    "url": "https://github.com/ClawLabsAI/free-ai-models",
    "owner": "ClawLabsAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/268434294?v=4",
-   "stars": 319,
+   "stars": 321,
    "forks": 33,
-   "open_issues": 5,
+   "open_issues": 6,
    "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T00:06:02Z",
+   "pushed_at": "2026-12-16T15:10:09Z",
    "created_at": "2026-05-07T13:55:59Z",
    "description": "Daily-updated list of free AI models (free LLM APIs), ranked by quality with live status. Plus one OpenAI-compatible endpoint that routes to the best one.",
    "source_description": "Daily-updated list of free AI models (free LLM APIs), ranked by quality with live status. Plus one OpenAI-compatible endpoint that routes to the best one.",
@@ -3519,7 +3586,7 @@
    ],
    "category": "Collections",
    "momentum": 60,
-   "rank": 94
+   "rank": 96
   },
   {
    "name": "APIPark",
@@ -3556,7 +3623,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 59,
-   "rank": 95
+   "rank": 97
   },
   {
    "name": "SiftGate",
@@ -3599,7 +3666,7 @@
    ],
    "category": "Routers",
    "momentum": 59,
-   "rank": 96
+   "rank": 98
   },
   {
    "name": "gateway",
@@ -3632,7 +3699,7 @@
    ],
    "category": "Multi-Provider SDKs",
    "momentum": 59,
-   "rank": 97
+   "rank": 99
   },
   {
    "name": "olla",
@@ -3641,7 +3708,7 @@
    "url": "https://github.com/thushan/olla",
    "owner": "thushan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/68254?v=4",
-   "stars": 354,
+   "stars": 355,
    "forks": 69,
    "open_issues": 35,
    "language": "Go",
@@ -3675,7 +3742,7 @@
    ],
    "category": "Routers",
    "momentum": 59,
-   "rank": 98
+   "rank": 100
   },
   {
    "name": "ai-gateway",
@@ -3714,7 +3781,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 59,
-   "rank": 99
+   "rank": 101
   },
   {
    "name": "aimux",
@@ -3751,7 +3818,37 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 59,
-   "rank": 100
+   "rank": 102
+  },
+  {
+   "name": "freelane",
+   "full_name": "trefeon/freelane",
+   "slug": "trefeon-freelane",
+   "url": "https://github.com/trefeon/freelane",
+   "owner": "trefeon",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/95156714?v=4",
+   "stars": 295,
+   "forks": 66,
+   "open_issues": 3,
+   "language": "Go",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T13:10:34Z",
+   "created_at": "2026-08-11T07:06:43Z",
+   "description": "Keyless free-AI gateway and free LLM router - OpenAI/Anthropic-compatible endpoints over anonymous upstream lanes with embedded Svelte 5 dashboard",
+   "source_description": "Keyless free-AI gateway and free LLM router - OpenAI/Anthropic-compatible endpoints over anonymous upstream lanes with embedded Svelte 5 dashboard",
+   "description_review": {},
+   "topics": [
+    "ai-gateway",
+    "anthropic",
+    "free-llm",
+    "go",
+    "llm-router",
+    "openai-compatible",
+    "svelte"
+   ],
+   "category": "Routers",
+   "momentum": 59,
+   "rank": 103
   },
   {
    "name": "1flowbase",
@@ -3794,7 +3891,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 59,
-   "rank": 101
+   "rank": 104
   },
   {
    "name": "aisix",
@@ -3808,7 +3905,7 @@
    "open_issues": 61,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:20:17Z",
+   "pushed_at": "2026-12-16T12:13:15Z",
    "created_at": "2026-04-17T03:44:47Z",
    "description": "Open-source AI gateway for LLMs & AI agents, built in Rust. One OpenAI-compatible API for OpenAI, Anthropic, Gemini, Bedrock & more — routing, guardrails, caching, rate limits, observability.",
    "source_description": "Open-source AI gateway for LLMs & AI agents, built in Rust. One OpenAI-compatible API for OpenAI, Anthropic, Gemini, Bedrock & more — routing, guardrails, caching, rate limits, observability.",
@@ -3837,7 +3934,7 @@
    ],
    "category": "Routers",
    "momentum": 59,
-   "rank": 102
+   "rank": 105
   },
   {
    "name": "gemini-stealth-bridge",
@@ -3869,35 +3966,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 59,
-   "rank": 103
-  },
-  {
-   "name": "virtual-card-usdt-llm-router-gateway-arbitrage-finops",
-   "full_name": "JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops",
-   "slug": "janiebodde6309-virtual-card-usdt-llm-router-gateway-arbitrage-finops",
-   "url": "https://github.com/JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops",
-   "owner": "JanieBodde6309",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/326786974?v=4",
-   "stars": 119,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "",
-   "license": "",
-   "pushed_at": "2026-11-13T07:21:07Z",
-   "created_at": "2026-11-13T07:19:44Z",
-   "description": "An architectural FinOps and payment-clearing guide for multi-provider LLM routers (OpenRouter / LiteLLM / Portkey) routing across Qwen4-Max, DeepSeek-V4.1, and Claude 5.2, preventing concurrent Auto-Topup bank freezes and cascade failures via USDT-funded CoreGold Virtual Cards (VCC) and Apple Pay.",
-   "source_description": "An architectural FinOps and payment-clearing guide for multi-provider LLM routers (OpenRouter / LiteLLM / Portkey) routing across Qwen4-Max, DeepSeek-V4.1, and Claude 5.2, preventing concurrent Auto-Topup bank freezes and cascade failures via USDT-funded CoreGold Virtual Cards (VCC) and Apple Pay.",
-   "description_review": {},
-   "topics": [
-    "ai",
-    "claude",
-    "coregold",
-    "deepseek-harness",
-    "vcc"
-   ],
-   "category": "Routers",
-   "momentum": 59,
-   "rank": 104
+   "rank": 106
   },
   {
    "name": "oriveo",
@@ -3906,7 +3975,7 @@
    "url": "https://github.com/oriveo/oriveo",
    "owner": "oriveo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/324486934?v=4",
-   "stars": 535,
+   "stars": 536,
    "forks": 22,
    "open_issues": 4,
    "language": "Swift",
@@ -3940,7 +4009,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 58,
-   "rank": 105
+   "rank": 107
   },
   {
    "name": "ungate",
@@ -3949,7 +4018,7 @@
    "url": "https://github.com/orchidfiles/ungate",
    "owner": "orchidfiles",
    "owner_avatar": "https://avatars.githubusercontent.com/u/266830218?v=4",
-   "stars": 248,
+   "stars": 249,
    "forks": 33,
    "open_issues": 71,
    "language": "TypeScript",
@@ -3978,7 +4047,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 58,
-   "rank": 106
+   "rank": 108
   },
   {
    "name": "bitrouter",
@@ -3989,10 +4058,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/193405925?v=4",
    "stars": 244,
    "forks": 25,
-   "open_issues": 42,
+   "open_issues": 41,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:27:58Z",
+   "pushed_at": "2026-12-16T09:46:13Z",
    "created_at": "2026-03-06T20:04:01Z",
    "description": "An open-source inference gateway & router.",
    "source_description": "An open-source inference gateway & router.",
@@ -4021,7 +4090,7 @@
    ],
    "category": "Routers",
    "momentum": 58,
-   "rank": 107
+   "rank": 109
   },
   {
    "name": "busbar",
@@ -4035,7 +4104,7 @@
    "open_issues": 4,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:29:45Z",
+   "pushed_at": "2026-12-16T19:09:18Z",
    "created_at": "2026-05-29T02:56:19Z",
    "description": "The execution control plane for AI agents. Govern every model request, MCP tool call, A2A delegation, and downstream action—while keeping your native protocols intact: six native LLM protocols in, six native LLM protocols out.",
    "source_description": "The execution control plane for AI agents. Govern every model request, MCP tool call, A2A delegation, and downstream action—while keeping your native protocols intact: six native LLM protocols in, six native LLM protocols out.",
@@ -4063,7 +4132,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 58,
-   "rank": 108
+   "rank": 110
   },
   {
    "name": "m365-copilot-proxy",
@@ -4072,12 +4141,12 @@
    "url": "https://github.com/cramt/m365-copilot-proxy",
    "owner": "cramt",
    "owner_avatar": "https://avatars.githubusercontent.com/u/23054512?v=4",
-   "stars": 223,
+   "stars": 225,
    "forks": 63,
-   "open_issues": 48,
+   "open_issues": 44,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-14T15:00:31Z",
+   "pushed_at": "2026-12-16T19:49:05Z",
    "created_at": "2026-03-26T21:28:59Z",
    "description": "OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you already have as a backend for pi, openclaw and other coding agents. Prompt-emulated tool calling, no extra licence, no MCP.",
    "source_description": "OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you already have as a backend for pi, openclaw and other coding agents. Prompt-emulated tool calling, no extra licence, no MCP.",
@@ -4094,7 +4163,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 58,
-   "rank": 109
+   "rank": 111
   },
   {
    "name": "clauderipple",
@@ -4103,8 +4172,8 @@
    "url": "https://github.com/PBJ-2/clauderipple",
    "owner": "PBJ-2",
    "owner_avatar": "https://avatars.githubusercontent.com/u/285703651?v=4",
-   "stars": 136,
-   "forks": 31,
+   "stars": 138,
+   "forks": 30,
    "open_issues": 3,
    "language": "TypeScript",
    "license": "GPL-3.0",
@@ -4137,7 +4206,35 @@
    ],
    "category": "Caching & Cost",
    "momentum": 58,
-   "rank": 110
+   "rank": 112
+  },
+  {
+   "name": "virtual-card-usdt-llm-router-gateway-arbitrage-finops",
+   "full_name": "JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops",
+   "slug": "janiebodde6309-virtual-card-usdt-llm-router-gateway-arbitrage-finops",
+   "url": "https://github.com/JanieBodde6309/virtual-card-usdt-llm-router-gateway-arbitrage-finops",
+   "owner": "JanieBodde6309",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/326786974?v=4",
+   "stars": 119,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "",
+   "license": "",
+   "pushed_at": "2026-11-13T07:21:07Z",
+   "created_at": "2026-11-13T07:19:44Z",
+   "description": "An architectural FinOps and payment-clearing guide for multi-provider LLM routers (OpenRouter / LiteLLM / Portkey) routing across Qwen4-Max, DeepSeek-V4.1, and Claude 5.2, preventing concurrent Auto-Topup bank freezes and cascade failures via USDT-funded CoreGold Virtual Cards (VCC) and Apple Pay.",
+   "source_description": "An architectural FinOps and payment-clearing guide for multi-provider LLM routers (OpenRouter / LiteLLM / Portkey) routing across Qwen4-Max, DeepSeek-V4.1, and Claude 5.2, preventing concurrent Auto-Topup bank freezes and cascade failures via USDT-funded CoreGold Virtual Cards (VCC) and Apple Pay.",
+   "description_review": {},
+   "topics": [
+    "ai",
+    "claude",
+    "coregold",
+    "deepseek-harness",
+    "vcc"
+   ],
+   "category": "Routers",
+   "momentum": 58,
+   "rank": 113
   },
   {
    "name": "claude-router",
@@ -4146,12 +4243,12 @@
    "url": "https://github.com/alexei-led/claude-router",
    "owner": "alexei-led",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1898375?v=4",
-   "stars": 94,
-   "forks": 15,
+   "stars": 96,
+   "forks": 16,
    "open_issues": 6,
    "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T10:06:30Z",
+   "pushed_at": "2026-12-16T11:25:17Z",
    "created_at": "2026-09-22T13:02:07Z",
    "description": "Claude Code plugin that picks the model and effort for each turn (micro, low, medium, or high tier), advised by Jev, Clef, OpenAI, or a local Ollama classifier.",
    "source_description": "Claude Code plugin that picks the model and effort for each turn (micro, low, medium, or high tier), advised by Jev, Clef, OpenAI, or a local Ollama classifier.",
@@ -4173,7 +4270,7 @@
    ],
    "category": "Routers",
    "momentum": 58,
-   "rank": 111
+   "rank": 114
   },
   {
    "name": "xhub",
@@ -4203,41 +4300,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 58,
-   "rank": 112
-  },
-  {
-   "name": "litellm-agent-control-plane",
-   "full_name": "LiteLLM-Labs/litellm-agent-control-plane",
-   "slug": "litellm-labs-litellm-agent-control-plane",
-   "url": "https://github.com/LiteLLM-Labs/litellm-agent-control-plane",
-   "owner": "LiteLLM-Labs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/288467443?v=4",
-   "stars": 1349,
-   "forks": 151,
-   "open_issues": 40,
-   "language": "Rust",
-   "license": "MIT",
-   "pushed_at": "2026-10-24T23:29:54Z",
-   "created_at": "2026-05-07T21:35:39Z",
-   "description": "1 place to call all your agents - OpenCode, Hermes, Claude Managed Agents, Cursor Agents API, DeepAgents.",
-   "source_description": "1 place to call all your agents - OpenCode, Hermes, Claude Managed Agents, Cursor Agents API, DeepAgents.",
-   "description_review": {},
-   "topics": [
-    "agent-builder",
-    "agent-builder-tools",
-    "agent-platform",
-    "agent-vault",
-    "ai-gateway",
-    "claude-code",
-    "codex",
-    "codex-cli",
-    "litellm",
-    "litellm-ai-gateway",
-    "sandbox"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 57,
-   "rank": 113
+   "rank": 115
   },
   {
    "name": "wyoming_openai",
@@ -4267,7 +4330,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 57,
-   "rank": 114
+   "rank": 116
   },
   {
    "name": "hub",
@@ -4301,7 +4364,7 @@
    ],
    "category": "Observability Gateways",
    "momentum": 57,
-   "rank": 115
+   "rank": 117
   },
   {
    "name": "outsourcerer",
@@ -4344,7 +4407,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 57,
-   "rank": 116
+   "rank": 118
   },
   {
    "name": "proxy",
@@ -4376,7 +4439,7 @@
    ],
    "category": "Caching & Cost",
    "momentum": 57,
-   "rank": 117
+   "rank": 119
   },
   {
    "name": "openlynx",
@@ -4390,7 +4453,7 @@
    "open_issues": 36,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:31:24Z",
+   "pushed_at": "2026-12-16T17:58:08Z",
    "created_at": "2026-02-07T05:47:35Z",
    "description": "Self-hosted AI Gateway — connect Claude Code, Codex, Gemini CLI and any SDK to any model provider with protocol translation.",
    "source_description": "Self-hosted AI Gateway — connect Claude Code, Codex, Gemini CLI and any SDK to any model provider with protocol translation.",
@@ -4409,7 +4472,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 57,
-   "rank": 118
+   "rank": 120
   },
   {
    "name": "self-hosted-ai-stack",
@@ -4452,7 +4515,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 57,
-   "rank": 119
+   "rank": 121
   },
   {
    "name": "freellmpool",
@@ -4461,15 +4524,15 @@
    "url": "https://github.com/0xzr/freellmpool",
    "owner": "0xzr",
    "owner_avatar": "https://avatars.githubusercontent.com/u/111210386?v=4",
-   "stars": 166,
+   "stars": 167,
    "forks": 27,
-   "open_issues": 1,
+   "open_issues": 4,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T01:16:02Z",
+   "pushed_at": "2026-12-16T19:45:16Z",
    "created_at": "2026-06-03T00:35:58Z",
-   "description": "Free LLM gateway: 22 LLM providers, 178 enabled chat routes, 431 cataloged chat models; keyless start when available.",
-   "source_description": "Free LLM gateway: 22 LLM providers, 178 enabled chat routes, 431 cataloged chat models; keyless start when available.",
+   "description": "Free LLM gateway: 24 LLM providers, 120 enabled chat routes, 470 cataloged chat models; keyless start when available.",
+   "source_description": "Free LLM gateway: 24 LLM providers, 120 enabled chat routes, 470 cataloged chat models; keyless start when available.",
    "description_review": {},
    "topics": [
     "anthropic",
@@ -4495,7 +4558,7 @@
    ],
    "category": "Collections",
    "momentum": 57,
-   "rank": 120
+   "rank": 122
   },
   {
    "name": "trirouter",
@@ -4504,7 +4567,7 @@
    "url": "https://github.com/hajdu-patrik/trirouter",
    "owner": "hajdu-patrik",
    "owner_avatar": "https://avatars.githubusercontent.com/u/87029162?v=4",
-   "stars": 116,
+   "stars": 119,
    "forks": 0,
    "open_issues": 1,
    "language": "Python",
@@ -4526,7 +4589,7 @@
    ],
    "category": "Routers",
    "momentum": 57,
-   "rank": 121
+   "rank": 123
   },
   {
    "name": "llmio",
@@ -4567,7 +4630,7 @@
    ],
    "category": "Observability Gateways",
    "momentum": 56,
-   "rank": 122
+   "rank": 124
   },
   {
    "name": "lm-proxy",
@@ -4576,7 +4639,7 @@
    "url": "https://github.com/Nayjest/lm-proxy",
    "owner": "Nayjest",
    "owner_avatar": "https://avatars.githubusercontent.com/u/153999?v=4",
-   "stars": 173,
+   "stars": 175,
    "forks": 20,
    "open_issues": 12,
    "language": "Python",
@@ -4606,7 +4669,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 56,
-   "rank": 123
+   "rank": 125
   },
   {
    "name": "llamactl",
@@ -4617,10 +4680,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/10765804?v=4",
    "stars": 164,
    "forks": 36,
-   "open_issues": 4,
+   "open_issues": 3,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-14T21:04:43Z",
+   "pushed_at": "2026-12-16T11:49:26Z",
    "created_at": "2025-07-16T18:02:27Z",
    "description": "Unified management and routing for llama.cpp, MLX and vLLM models with web dashboard.",
    "source_description": "Unified management and routing for llama.cpp, MLX and vLLM models with web dashboard.",
@@ -4642,7 +4705,7 @@
    ],
    "category": "Routers",
    "momentum": 56,
-   "rank": 124
+   "rank": 126
   },
   {
    "name": "zen-proxy",
@@ -4681,7 +4744,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 56,
-   "rank": 125
+   "rank": 127
   },
   {
    "name": "apowerb",
@@ -4690,9 +4753,9 @@
    "url": "https://github.com/apowerb/apowerb",
    "owner": "apowerb",
    "owner_avatar": "https://avatars.githubusercontent.com/u/310538280?v=4",
-   "stars": 160,
+   "stars": 158,
    "forks": 53,
-   "open_issues": 50,
+   "open_issues": 53,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-15T12:18:44Z",
@@ -4721,7 +4784,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 56,
-   "rank": 126
+   "rank": 128
   },
   {
    "name": "gpt2giga",
@@ -4732,7 +4795,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/103576137?v=4",
    "stars": 157,
    "forks": 52,
-   "open_issues": 12,
+   "open_issues": 13,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-14T01:06:05Z",
@@ -4754,7 +4817,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 56,
-   "rank": 127
+   "rank": 129
   },
   {
    "name": "voidllm",
@@ -4797,7 +4860,7 @@
    ],
    "category": "Routers",
    "momentum": 56,
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "syda",
@@ -4811,7 +4874,7 @@
    "open_issues": 4,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:13:12Z",
+   "pushed_at": "2026-12-16T05:41:21Z",
    "created_at": "2025-05-11T19:46:15Z",
    "description": "AI-powered synthetic data generation — structured tables, unstructured documents, multi-provider LLM support, referential integrity, and code-gen mode for millions of rows",
    "source_description": "AI-powered synthetic data generation — structured tables, unstructured documents, multi-provider LLM support, referential integrity, and code-gen mode for millions of rows",
@@ -4832,7 +4895,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 56,
-   "rank": 129
+   "rank": 131
   },
   {
    "name": "AntigravityProxyLauncher",
@@ -4867,7 +4930,74 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 56,
-   "rank": 130
+   "rank": 132
+  },
+  {
+   "name": "system-one",
+   "full_name": "iamaamir/system-one",
+   "slug": "iamaamir-system-one",
+   "url": "https://github.com/iamaamir/system-one",
+   "owner": "iamaamir",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/8420386?v=4",
+   "stars": 78,
+   "forks": 6,
+   "open_issues": 4,
+   "language": "TypeScript",
+   "license": "",
+   "pushed_at": "2026-12-11T02:38:57Z",
+   "created_at": "2026-09-22T10:20:21Z",
+   "description": "Provider-neutral System One runtime for TypeScript and Pi",
+   "source_description": "Provider-neutral System One runtime for TypeScript and Pi",
+   "description_review": {},
+   "topics": [
+    "calibrated-classification",
+    "choice-noul-score",
+    "decision-models",
+    "jev",
+    "model-routing",
+    "pi-coding-agent",
+    "provider-neutral",
+    "reflex",
+    "system-one",
+    "typesafe",
+    "typescript"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 56,
+   "rank": 133
+  },
+  {
+   "name": "chatgpt-route-inspector",
+   "full_name": "Liu-Bot24/chatgpt-route-inspector",
+   "slug": "liu-bot24-chatgpt-route-inspector",
+   "url": "https://github.com/Liu-Bot24/chatgpt-route-inspector",
+   "owner": "Liu-Bot24",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/19883896?v=4",
+   "stars": 179,
+   "forks": 10,
+   "open_issues": 1,
+   "language": "TypeScript",
+   "license": "",
+   "pushed_at": "2026-12-07T04:40:35Z",
+   "created_at": "2026-08-11T04:32:40Z",
+   "description": "ChatGPT 模型路由检测器：查看服务器报告的真实响应模型，自动识别路由降级，GPT Pro 计划降智查询。｜ChatGPT Model Route Inspector: view the actual response model reported by the server, automatically detect routing downgrades, and check whether GPT Pro requests are being downgraded.",
+   "source_description": "ChatGPT 模型路由检测器：查看服务器报告的真实响应模型，自动识别路由降级，GPT Pro 计划降智查询。｜ChatGPT Model Route Inspector: view the actual response model reported by the server, automatically detect routing downgrades, and check whether GPT Pro requests are being downgraded.",
+   "description_review": {},
+   "topics": [
+    "browser-extension",
+    "chatgpt",
+    "chrome-extension",
+    "gpt",
+    "gpt-pro",
+    "manifest-v3",
+    "model-routing",
+    "openai",
+    "route-inspector",
+    "webextension"
+   ],
+   "category": "Routers",
+   "momentum": 55,
+   "rank": 134
   },
   {
    "name": "llm-router",
@@ -4902,75 +5032,8 @@
     "openai"
    ],
    "category": "Routers",
-   "momentum": 56,
-   "rank": 131
-  },
-  {
-   "name": "system-one",
-   "full_name": "iamaamir/system-one",
-   "slug": "iamaamir-system-one",
-   "url": "https://github.com/iamaamir/system-one",
-   "owner": "iamaamir",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/8420386?v=4",
-   "stars": 76,
-   "forks": 6,
-   "open_issues": 4,
-   "language": "TypeScript",
-   "license": "",
-   "pushed_at": "2026-12-11T02:38:57Z",
-   "created_at": "2026-09-22T10:20:21Z",
-   "description": "Provider-neutral System One runtime for TypeScript and Pi",
-   "source_description": "Provider-neutral System One runtime for TypeScript and Pi",
-   "description_review": {},
-   "topics": [
-    "calibrated-classification",
-    "choice-noul-score",
-    "decision-models",
-    "jev",
-    "model-routing",
-    "pi-coding-agent",
-    "provider-neutral",
-    "reflex",
-    "system-one",
-    "typesafe",
-    "typescript"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 56,
-   "rank": 132
-  },
-  {
-   "name": "chatgpt-route-inspector",
-   "full_name": "Liu-Bot24/chatgpt-route-inspector",
-   "slug": "liu-bot24-chatgpt-route-inspector",
-   "url": "https://github.com/Liu-Bot24/chatgpt-route-inspector",
-   "owner": "Liu-Bot24",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/19883896?v=4",
-   "stars": 179,
-   "forks": 10,
-   "open_issues": 1,
-   "language": "TypeScript",
-   "license": "",
-   "pushed_at": "2026-12-07T04:40:35Z",
-   "created_at": "2026-08-11T04:32:40Z",
-   "description": "ChatGPT 模型路由检测器：查看服务器报告的真实响应模型，自动识别路由降级，GPT Pro 计划降智查询。｜ChatGPT Model Route Inspector: view the actual response model reported by the server, automatically detect routing downgrades, and check whether GPT Pro requests are being downgraded.",
-   "source_description": "ChatGPT 模型路由检测器：查看服务器报告的真实响应模型，自动识别路由降级，GPT Pro 计划降智查询。｜ChatGPT Model Route Inspector: view the actual response model reported by the server, automatically detect routing downgrades, and check whether GPT Pro requests are being downgraded.",
-   "description_review": {},
-   "topics": [
-    "browser-extension",
-    "chatgpt",
-    "chrome-extension",
-    "gpt",
-    "gpt-pro",
-    "manifest-v3",
-    "model-routing",
-    "openai",
-    "route-inspector",
-    "webextension"
-   ],
-   "category": "Routers",
    "momentum": 55,
-   "rank": 133
+   "rank": 135
   },
   {
    "name": "ai-relay",
@@ -5013,7 +5076,7 @@
    ],
    "category": "Routers",
    "momentum": 55,
-   "rank": 134
+   "rank": 136
   },
   {
    "name": "litellm-rs",
@@ -5024,10 +5087,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/19658300?v=4",
    "stars": 130,
    "forks": 18,
-   "open_issues": 1,
+   "open_issues": 2,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-15T12:14:07Z",
+   "pushed_at": "2026-12-16T17:20:43Z",
    "created_at": "2025-07-15T06:04:01Z",
    "description": "Self-hosted Rust LLM gateway with OpenAI-compatible APIs, load balancing, failover, and a reusable Rust kernel.",
    "source_description": "Self-hosted Rust LLM gateway with OpenAI-compatible APIs, load balancing, failover, and a reusable Rust kernel.",
@@ -5051,7 +5114,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 55,
-   "rank": 135
+   "rank": 137
   },
   {
    "name": "nexus-llm-router",
@@ -5094,7 +5157,41 @@
    ],
    "category": "Routers",
    "momentum": 55,
-   "rank": 136
+   "rank": 138
+  },
+  {
+   "name": "Routerly",
+   "full_name": "Inebrio/Routerly",
+   "slug": "inebrio-routerly",
+   "url": "https://github.com/Inebrio/Routerly",
+   "owner": "Inebrio",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/193476043?v=4",
+   "stars": 112,
+   "forks": 18,
+   "open_issues": 4,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-16T17:40:32Z",
+   "created_at": "2026-02-27T18:12:18Z",
+   "description": "Self-hosted LLM gateway that routes requests across AI providers (OpenAI, Anthropic, Gemini, Mistral, Ollama) using intelligent multi-policy scoring — including an LLM-native routing policy. Drop-in compatible: just swap the base URL. No database required, built-in cost tracking, budget enforcement and multi-tenant isolation.",
+   "source_description": "Self-hosted LLM gateway that routes requests across AI providers (OpenAI, Anthropic, Gemini, Mistral, Ollama) using intelligent multi-policy scoring — including an LLM-native routing policy. Drop-in compatible: just swap the base URL. No database required, built-in cost tracking, budget enforcement and multi-tenant isolation.",
+   "description_review": {},
+   "topics": [
+    "ai-gateway",
+    "ai-router",
+    "anthropic",
+    "budget-enforcement",
+    "cost-tracking",
+    "llm-gateway",
+    "llm-proxy",
+    "llm-routing",
+    "multi-tenant",
+    "openai-proxy",
+    "self-hosted"
+   ],
+   "category": "Routers",
+   "momentum": 55,
+   "rank": 139
   },
   {
    "name": "tokenbank",
@@ -5108,7 +5205,7 @@
    "open_issues": 6,
    "language": "JavaScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:59:52Z",
+   "pushed_at": "2026-12-16T11:09:47Z",
    "created_at": "2026-05-09T05:27:15Z",
    "description": "Token Bank — the local LLM gateway that sits between your AI agents and every provider.  Know where tokens go · Spend less with smart routing to Ollama, Groq, GitHub Models · Earn by sharing idle quota on a community P2P network.  One-click onboarding for Cursor, Claude Code, Codex CLI, Gemini CLI — no agent changes. Full trace, seamless model swap",
    "source_description": "Token Bank — the local LLM gateway that sits between your AI agents and every provider.  Know where tokens go · Spend less with smart routing to Ollama, Groq, GitHub Models · Earn by sharing idle quota on a community P2P network.  One-click onboarding for Cursor, Claude Code, Codex CLI, Gemini CLI — no agent changes. Full trace, seamless model swap",
@@ -5137,7 +5234,7 @@
    ],
    "category": "Routers",
    "momentum": 55,
-   "rank": 137
+   "rank": 140
   },
   {
    "name": "llm-gateway",
@@ -5151,7 +5248,7 @@
    "open_issues": 14,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T22:00:36Z",
+   "pushed_at": "2026-12-16T19:36:42Z",
    "created_at": "2026-02-05T20:39:02Z",
    "description": "Zero trust LLM gateway. OpenAI-compatible proxy with semantic routing and load balancing across OpenAI, Anthropic, Ollama, vLLM, and any            compatible backend. Identity-based access, virtual API keys, and end-to-end encryption via OpenZiti",
    "source_description": "Zero trust LLM gateway. OpenAI-compatible proxy with semantic routing and load balancing across OpenAI, Anthropic, Ollama, vLLM, and any            compatible backend. Identity-based access, virtual API keys, and end-to-end encryption via OpenZiti",
@@ -5180,7 +5277,7 @@
    ],
    "category": "Routers",
    "momentum": 55,
-   "rank": 138
+   "rank": 141
   },
   {
    "name": "dsh-model",
@@ -5189,7 +5286,7 @@
    "url": "https://github.com/AIcivilization/dsh-model",
    "owner": "AIcivilization",
    "owner_avatar": "https://avatars.githubusercontent.com/u/268566591?v=4",
-   "stars": 44,
+   "stars": 45,
    "forks": 5,
    "open_issues": 1,
    "language": "TypeScript",
@@ -5223,7 +5320,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 55,
-   "rank": 139
+   "rank": 142
   },
   {
    "name": "qoder-proxy",
@@ -5256,7 +5353,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 54,
-   "rank": 140
+   "rank": 143
   },
   {
    "name": "Clipal",
@@ -5290,75 +5387,7 @@
    ],
    "category": "Routers",
    "momentum": 54,
-   "rank": 141
-  },
-  {
-   "name": "aistupidmeter-web",
-   "full_name": "StudioPlatforms/aistupidmeter-web",
-   "slug": "studioplatforms-aistupidmeter-web",
-   "url": "https://github.com/StudioPlatforms/aistupidmeter-web",
-   "owner": "StudioPlatforms",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/80060894?v=4",
-   "stars": 116,
-   "forks": 7,
-   "open_issues": 0,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-11T10:35:09Z",
-   "created_at": "2025-09-11T07:44:08Z",
-   "description": "AI Stupid Level — independent, continuous LLM benchmarks (coding, reasoning, tool use), drift detection and a benchmark-driven Smart Router. Web app source; methodology public, test tasks private.",
-   "source_description": "AI Stupid Level — independent, continuous LLM benchmarks (coding, reasoning, tool use), drift detection and a benchmark-driven Smart Router. Web app source; methodology public, test tasks private.",
-   "description_review": {},
-   "topics": [
-    "ai-benchmark",
-    "ai-gateway",
-    "drift-detection",
-    "llm-benchmark",
-    "llm-evaluation",
-    "llm-leaderboard",
-    "llm-router",
-    "model-drift",
-    "nextjs",
-    "openai-compatible",
-    "typescript"
-   ],
-   "category": "Routers",
-   "momentum": 54,
-   "rank": 142
-  },
-  {
-   "name": "Routerly",
-   "full_name": "Inebrio/Routerly",
-   "slug": "inebrio-routerly",
-   "url": "https://github.com/Inebrio/Routerly",
-   "owner": "Inebrio",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/193476043?v=4",
-   "stars": 111,
-   "forks": 18,
-   "open_issues": 3,
-   "language": "TypeScript",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-14T15:08:58Z",
-   "created_at": "2026-02-27T18:12:18Z",
-   "description": "Self-hosted LLM gateway that routes requests across AI providers (OpenAI, Anthropic, Gemini, Mistral, Ollama) using intelligent multi-policy scoring — including an LLM-native routing policy. Drop-in compatible: just swap the base URL. No database required, built-in cost tracking, budget enforcement and multi-tenant isolation.",
-   "source_description": "Self-hosted LLM gateway that routes requests across AI providers (OpenAI, Anthropic, Gemini, Mistral, Ollama) using intelligent multi-policy scoring — including an LLM-native routing policy. Drop-in compatible: just swap the base URL. No database required, built-in cost tracking, budget enforcement and multi-tenant isolation.",
-   "description_review": {},
-   "topics": [
-    "ai-gateway",
-    "ai-router",
-    "anthropic",
-    "budget-enforcement",
-    "cost-tracking",
-    "llm-gateway",
-    "llm-proxy",
-    "llm-routing",
-    "multi-tenant",
-    "openai-proxy",
-    "self-hosted"
-   ],
-   "category": "Routers",
-   "momentum": 54,
-   "rank": 143
+   "rank": 144
   },
   {
    "name": "pi",
@@ -5372,7 +5401,7 @@
    "open_issues": 1,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-15T10:47:16Z",
+   "pushed_at": "2026-12-16T10:32:19Z",
    "created_at": "2026-06-09T10:05:50Z",
    "description": "A pure-Go port of pi (earendil-works/pi) — the pi-ai unified multi-provider LLM API, pi-agent-core agent loop, and pi-coding-agent, native in Go with no Node.js runtime. Anthropic/OpenAI/Google, 999-model catalog.",
    "source_description": "A pure-Go port of pi (earendil-works/pi) — the pi-ai unified multi-provider LLM API, pi-agent-core agent loop, and pi-coding-agent, native in Go with no Node.js runtime. Anthropic/OpenAI/Google, 999-model catalog.",
@@ -5396,7 +5425,7 @@
    ],
    "category": "Collections",
    "momentum": 54,
-   "rank": 144
+   "rank": 145
   },
   {
    "name": "loxilb-inference-gateway",
@@ -5410,7 +5439,7 @@
    "open_issues": 31,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T07:23:18Z",
+   "pushed_at": "2026-12-16T06:02:26Z",
    "created_at": "2026-07-20T11:24:13Z",
    "description": "Inference-aware L4/L7 load balancer for LLM serving fleets, forked from loxilb",
    "source_description": "Inference-aware L4/L7 load balancer for LLM serving fleets, forked from loxilb",
@@ -5429,7 +5458,29 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 54,
-   "rank": 145
+   "rank": 146
+  },
+  {
+   "name": "freellmapi",
+   "full_name": "Srvankit/freellmapi",
+   "slug": "srvankit-freellmapi",
+   "url": "https://github.com/Srvankit/freellmapi",
+   "owner": "Srvankit",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/167362173?v=4",
+   "stars": 80,
+   "forks": 22,
+   "open_issues": 0,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-01T13:49:20Z",
+   "created_at": "2026-09-25T10:24:36Z",
+   "description": "7.4 billion tokens per month. 34 free LLM providers. 635 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "source_description": "7.4 billion tokens per month. 34 free LLM providers. 635 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "description_review": {},
+   "topics": [],
+   "category": "Routers",
+   "momentum": 54,
+   "rank": 147
   },
   {
    "name": "Lamp-Guide",
@@ -5458,7 +5509,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 54,
-   "rank": 146
+   "rank": 148
   },
   {
    "name": "llm-router",
@@ -5482,7 +5533,7 @@
    ],
    "category": "Routers",
    "momentum": 53,
-   "rank": 147
+   "rank": 149
   },
   {
    "name": "guidance-for-multi-provider-generative-ai-gateway-on-aws",
@@ -5504,7 +5555,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 53,
-   "rank": 148
+   "rank": 150
   },
   {
    "name": "sugt",
@@ -5540,7 +5591,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 53,
-   "rank": 149
+   "rank": 151
   },
   {
    "name": "PandaOrchestrator",
@@ -5562,7 +5613,7 @@
    "topics": [],
    "category": "Routers",
    "momentum": 53,
-   "rank": 150
+   "rank": 152
   },
   {
    "name": "tuxevil-rotator",
@@ -5599,7 +5650,49 @@
    ],
    "category": "Routers",
    "momentum": 53,
-   "rank": 151
+   "rank": 153
+  },
+  {
+   "name": "trinity_coordinator",
+   "full_name": "nshkrdotcom/trinity_coordinator",
+   "slug": "nshkrdotcom-trinity-coordinator",
+   "url": "https://github.com/nshkrdotcom/trinity_coordinator",
+   "owner": "nshkrdotcom",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/127063941?v=4",
+   "stars": 79,
+   "forks": 17,
+   "open_issues": 3,
+   "language": "Elixir",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T19:27:26Z",
+   "created_at": "2026-04-26T00:39:37Z",
+   "description": "TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion.",
+   "source_description": "TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion.",
+   "description_review": {},
+   "topics": [
+    "agentic-ai",
+    "axon",
+    "bumblebee",
+    "coordinator",
+    "dialyxir",
+    "elixir",
+    "exla",
+    "exunit",
+    "hexdocs",
+    "large-language-models",
+    "llm",
+    "machine-learning",
+    "model-routing",
+    "multi-agent-systems",
+    "nshkr-ai-agents",
+    "nx",
+    "orchestration",
+    "req",
+    "router"
+   ],
+   "category": "Routers",
+   "momentum": 53,
+   "rank": 154
   },
   {
    "name": "model-orchestrator",
@@ -5608,7 +5701,7 @@
    "url": "https://github.com/aunysillyme/model-orchestrator",
    "owner": "aunysillyme",
    "owner_avatar": "https://avatars.githubusercontent.com/u/126729345?v=4",
-   "stars": 59,
+   "stars": 63,
    "forks": 10,
    "open_issues": 0,
    "language": "JavaScript",
@@ -5642,7 +5735,7 @@
    ],
    "category": "Routers",
    "momentum": 53,
-   "rank": 152
+   "rank": 155
   },
   {
    "name": "AgnesAI-Models",
@@ -5651,7 +5744,7 @@
    "url": "https://github.com/AgnesAI-Labs/AgnesAI-Models",
    "owner": "AgnesAI-Labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/208017515?v=4",
-   "stars": 5288,
+   "stars": 5289,
    "forks": 349,
    "open_issues": 99,
    "language": "",
@@ -5669,7 +5762,7 @@
    ],
    "category": "Collections",
    "momentum": 52,
-   "rank": 153
+   "rank": 156
   },
   {
    "name": "Deepseek-API",
@@ -5703,7 +5796,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 52,
-   "rank": 154
+   "rank": 157
   },
   {
    "name": "agent-router",
@@ -5737,7 +5830,7 @@
    ],
    "category": "Routers",
    "momentum": 52,
-   "rank": 155
+   "rank": 158
   },
   {
    "name": "not-fade-away",
@@ -5770,7 +5863,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 52,
-   "rank": 156
+   "rank": 159
   },
   {
    "name": "PrivAiTe",
@@ -5779,7 +5872,7 @@
    "url": "https://github.com/crp4222/PrivAiTe",
    "owner": "crp4222",
    "owner_avatar": "https://avatars.githubusercontent.com/u/121295348?v=4",
-   "stars": 80,
+   "stars": 81,
    "forks": 5,
    "open_issues": 3,
    "language": "Python",
@@ -5813,7 +5906,7 @@
    ],
    "category": "Observability Gateways",
    "momentum": 52,
-   "rank": 157
+   "rank": 160
   },
   {
    "name": "synkora-ai",
@@ -5824,10 +5917,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/271684909?v=4",
    "stars": 65,
    "forks": 11,
-   "open_issues": 4,
+   "open_issues": 7,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T02:09:20Z",
+   "pushed_at": "2026-12-16T17:19:53Z",
    "created_at": "2026-03-22T01:24:44Z",
    "description": "Open-source AI agent platform for building, deploying, and managing AI teammates. Role-based agents (PM, Engineer, Support, Marketing) with custom tools, knowledge bases, and 50+ integrations. Self-hosted, multi-provider LLM support, no vendor lock-in.",
    "source_description": "Open-source AI agent platform for building, deploying, and managing AI teammates. Role-based agents (PM, Engineer, Support, Marketing) with custom tools, knowledge bases, and 50+ integrations. Self-hosted, multi-provider LLM support, no vendor lock-in.",
@@ -5855,7 +5948,50 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 52,
-   "rank": 158
+   "rank": 161
+  },
+  {
+   "name": "tokio-prompt-orchestrator",
+   "full_name": "Mattbusel/tokio-prompt-orchestrator",
+   "slug": "mattbusel-tokio-prompt-orchestrator",
+   "url": "https://github.com/Mattbusel/tokio-prompt-orchestrator",
+   "owner": "Mattbusel",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/183046053?v=4",
+   "stars": 61,
+   "forks": 4,
+   "open_issues": 3,
+   "language": "Rust",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T15:48:54Z",
+   "created_at": "2025-10-07T15:33:26Z",
+   "description": "Your agents ask twice. You pay once. Rust LLM proxy: a repeated prompt goes upstream once, retries are capped in dollars, spend is reserved before the call. +0.5 ms, 55 MB, 16 MB image.",
+   "source_description": "Your agents ask twice. You pay once. Rust LLM proxy: a repeated prompt goes upstream once, retries are capped in dollars, spend is reserved before the call. +0.5 ms, 55 MB, 16 MB image.",
+   "description_review": {},
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "circuit-breaker",
+    "claude-code",
+    "deduplication",
+    "litellm-alternative",
+    "llm",
+    "llm-cost",
+    "llm-gateway",
+    "llm-proxy",
+    "llm-serving",
+    "mcp",
+    "multi-agent",
+    "openai",
+    "openai-proxy",
+    "prompt-caching",
+    "rate-limiting",
+    "rust",
+    "tokio",
+    "vllm"
+   ],
+   "category": "Caching & Cost",
+   "momentum": 52,
+   "rank": 162
   },
   {
    "name": "auto_ai_router",
@@ -5869,7 +6005,7 @@
    "open_issues": 5,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T21:20:50Z",
+   "pushed_at": "2026-12-16T17:13:53Z",
    "created_at": "2026-01-24T12:59:56Z",
    "description": "High-performance proxy router for LLM APIs with automatic load balancing, rate limiting, and fail2ban protection",
    "source_description": "High-performance proxy router for LLM APIs with automatic load balancing, rate limiting, and fail2ban protection",
@@ -5895,7 +6031,7 @@
    ],
    "category": "Routers",
    "momentum": 52,
-   "rank": 159
+   "rank": 163
   },
   {
    "name": "one-api",
@@ -5904,8 +6040,8 @@
    "url": "https://github.com/songquanpeng/one-api",
    "owner": "songquanpeng",
    "owner_avatar": "https://avatars.githubusercontent.com/u/39998050?v=4",
-   "stars": 37569,
-   "forks": 6882,
+   "stars": 37577,
+   "forks": 6880,
    "open_issues": 1040,
    "language": "JavaScript",
    "license": "MIT",
@@ -5929,7 +6065,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 51,
-   "rank": 160
+   "rank": 164
   },
   {
    "name": "FreeDeepseekAPI",
@@ -5938,7 +6074,7 @@
    "url": "https://github.com/ForgetMeAI/FreeDeepseekAPI",
    "owner": "ForgetMeAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/76566648?v=4",
-   "stars": 521,
+   "stars": 522,
    "forks": 121,
    "open_issues": 10,
    "language": "JavaScript",
@@ -5961,7 +6097,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 50,
-   "rank": 161
+   "rank": 165
   },
   {
    "name": "loreweaver",
@@ -5983,7 +6119,7 @@
    "topics": [],
    "category": "Self-Hosted Platforms",
    "momentum": 50,
-   "rank": 162
+   "rank": 166
   },
   {
    "name": "tamga",
@@ -6025,49 +6161,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 50,
-   "rank": 163
-  },
-  {
-   "name": "trinity_coordinator",
-   "full_name": "nshkrdotcom/trinity_coordinator",
-   "slug": "nshkrdotcom-trinity-coordinator",
-   "url": "https://github.com/nshkrdotcom/trinity_coordinator",
-   "owner": "nshkrdotcom",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/127063941?v=4",
-   "stars": 79,
-   "forks": 17,
-   "open_issues": 3,
-   "language": "Elixir",
-   "license": "MIT",
-   "pushed_at": "2026-11-26T02:46:54Z",
-   "created_at": "2026-04-26T00:39:37Z",
-   "description": "TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion.",
-   "source_description": "TRINITY in Elixir (An Evolved LLM Coordinator): route LLM calls via a small-model hidden-state router + Axon coordination head, with Thinker/Worker/Verifier orchestration and policy loop for acceptance-driven completion.",
-   "description_review": {},
-   "topics": [
-    "agentic-ai",
-    "axon",
-    "bumblebee",
-    "coordinator",
-    "dialyxir",
-    "elixir",
-    "exla",
-    "exunit",
-    "hexdocs",
-    "large-language-models",
-    "llm",
-    "machine-learning",
-    "model-routing",
-    "multi-agent-systems",
-    "nshkr-ai-agents",
-    "nx",
-    "orchestration",
-    "req",
-    "router"
-   ],
-   "category": "Routers",
-   "momentum": 49,
-   "rank": 164
+   "rank": 167
   },
   {
    "name": "Synapass",
@@ -6100,7 +6194,7 @@
    ],
    "category": "Routers",
    "momentum": 48,
-   "rank": 165
+   "rank": 168
   },
   {
    "name": "litemaas",
@@ -6122,7 +6216,7 @@
    "topics": [],
    "category": "Caching & Cost",
    "momentum": 48,
-   "rank": 166
+   "rank": 169
   },
   {
    "name": "Godot_AI",
@@ -6155,7 +6249,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 48,
-   "rank": 167
+   "rank": 170
   },
   {
    "name": "Free-Gemini-pro-API",
@@ -6165,7 +6259,7 @@
    "owner": "exelite-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/141553808?v=4",
    "stars": 63,
-   "forks": 33,
+   "forks": 34,
    "open_issues": 0,
    "language": "HTML",
    "license": "MIT",
@@ -6188,45 +6282,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 48,
-   "rank": 168
-  },
-  {
-   "name": "go-llm-proxy",
-   "full_name": "eidonix-ai/go-llm-proxy",
-   "slug": "eidonix-ai-go-llm-proxy",
-   "url": "https://github.com/eidonix-ai/go-llm-proxy",
-   "owner": "eidonix-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/363933550?v=4",
-   "stars": 44,
-   "forks": 14,
-   "open_issues": 0,
-   "language": "Go",
-   "license": "MIT",
-   "pushed_at": "2026-12-02T12:18:14Z",
-   "created_at": "2026-03-21T18:37:28Z",
-   "description": "Lightweight proxy for LLM",
-   "source_description": "Lightweight proxy for LLM",
-   "description_review": {},
-   "topics": [
-    "claude-code",
-    "claude-code-cli",
-    "codex",
-    "golang",
-    "homelab",
-    "llama-cpp",
-    "llama-server",
-    "llm",
-    "llm-proxy",
-    "openai-api",
-    "openai-proxy",
-    "qwen-code",
-    "responses-api",
-    "self-hosted",
-    "vllm"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 48,
-   "rank": 169
+   "rank": 171
   },
   {
    "name": "bedrock-access-gateway",
@@ -6255,37 +6311,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 47,
-   "rank": 170
-  },
-  {
-   "name": "fable-foreman",
-   "full_name": "olsenbrands/fable-foreman",
-   "slug": "olsenbrands-fable-foreman",
-   "url": "https://github.com/olsenbrands/fable-foreman",
-   "owner": "olsenbrands",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/235603794?v=4",
-   "stars": 155,
-   "forks": 38,
-   "open_issues": 4,
-   "language": "Shell",
-   "license": "MIT",
-   "pushed_at": "2026-10-22T09:44:24Z",
-   "created_at": "2026-07-10T09:25:59Z",
-   "description": "Turn Fable or Opus into your agent orchestrator: plan coding work, assign capable Claude, Codex, or Grok agents, and personally verify the result.",
-   "source_description": "Turn Fable or Opus into your agent orchestrator: plan coding work, assign capable Claude, Codex, or Grok agents, and personally verify the result.",
-   "description_review": {},
-   "topics": [
-    "ai-agents",
-    "claude",
-    "claude-code",
-    "codex",
-    "model-routing",
-    "orchestration",
-    "skills"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 47,
-   "rank": 171
+   "rank": 172
   },
   {
    "name": "AegisGate",
@@ -6323,7 +6349,37 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 47,
-   "rank": 172
+   "rank": 173
+  },
+  {
+   "name": "fable-foreman",
+   "full_name": "olsenbrands/fable-foreman",
+   "slug": "olsenbrands-fable-foreman",
+   "url": "https://github.com/olsenbrands/fable-foreman",
+   "owner": "olsenbrands",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/235603794?v=4",
+   "stars": 155,
+   "forks": 38,
+   "open_issues": 4,
+   "language": "Shell",
+   "license": "MIT",
+   "pushed_at": "2026-10-22T09:44:24Z",
+   "created_at": "2026-07-10T09:25:59Z",
+   "description": "Turn Fable or Opus into your agent orchestrator: plan coding work, assign capable Claude, Codex, or Grok agents, and personally verify the result.",
+   "source_description": "Turn Fable or Opus into your agent orchestrator: plan coding work, assign capable Claude, Codex, or Grok agents, and personally verify the result.",
+   "description_review": {},
+   "topics": [
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "codex",
+    "model-routing",
+    "orchestration",
+    "skills"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 46,
+   "rank": 174
   },
   {
    "name": "GLM-Free-API",
@@ -6345,7 +6401,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 46,
-   "rank": 173
+   "rank": 175
   },
   {
    "name": "tensorzero",
@@ -6388,7 +6444,7 @@
    ],
    "category": "Observability Gateways",
    "momentum": 45,
-   "rank": 174
+   "rank": 176
   },
   {
    "name": "coai",
@@ -6398,7 +6454,7 @@
    "owner": "coaidev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/125332171?v=4",
    "stars": 9341,
-   "forks": 1223,
+   "forks": 1222,
    "open_issues": 51,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -6422,7 +6478,7 @@
    ],
    "category": "Routers",
    "momentum": 44,
-   "rank": 175
+   "rank": 177
   },
   {
    "name": "cline-pass-switcher",
@@ -6432,7 +6488,7 @@
    "owner": "munmunjaklin458-afk",
    "owner_avatar": "https://avatars.githubusercontent.com/u/305410529?v=4",
    "stars": 275,
-   "forks": 67,
+   "forks": 66,
    "open_issues": 2,
    "language": "JavaScript",
    "license": "MIT",
@@ -6455,7 +6511,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 44,
-   "rank": 176
+   "rank": 178
   },
   {
    "name": "OmniKey-AI-Unified-Key-Manager",
@@ -6493,7 +6549,7 @@
    ],
    "category": "Self-Hosted Platforms",
    "momentum": 44,
-   "rank": 177
+   "rank": 179
   },
   {
    "name": "graybox",
@@ -6535,7 +6591,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 43,
-   "rank": 178
+   "rank": 180
   },
   {
    "name": "multi-llm-ts",
@@ -6564,7 +6620,7 @@
    ],
    "category": "Multi-Provider SDKs",
    "momentum": 43,
-   "rank": 179
+   "rank": 181
   },
   {
    "name": "unified-ai-api",
@@ -6598,7 +6654,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 43,
-   "rank": 180
+   "rank": 182
   },
   {
    "name": "RouteLLM",
@@ -6607,7 +6663,7 @@
    "url": "https://github.com/lm-sys/RouteLLM",
    "owner": "lm-sys",
    "owner_avatar": "https://avatars.githubusercontent.com/u/126381704?v=4",
-   "stars": 5779,
+   "stars": 5783,
    "forks": 469,
    "open_issues": 43,
    "language": "Python",
@@ -6620,7 +6676,7 @@
    "topics": [],
    "category": "Routers",
    "momentum": 42,
-   "rank": 181
+   "rank": 183
   },
   {
    "name": "moe-l2",
@@ -6650,7 +6706,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 42,
-   "rank": 182
+   "rank": 184
   },
   {
    "name": "prompt-cache",
@@ -6689,7 +6745,7 @@
    ],
    "category": "Caching & Cost",
    "momentum": 40,
-   "rank": 183
+   "rank": 185
   },
   {
    "name": "openai-gemini",
@@ -6698,7 +6754,7 @@
    "url": "https://github.com/PublicAffairs/openai-gemini",
    "owner": "PublicAffairs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/160492612?v=4",
-   "stars": 3695,
+   "stars": 3694,
    "forks": 5718,
    "open_issues": 19,
    "language": "JavaScript",
@@ -6718,7 +6774,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 39,
-   "rank": 184
+   "rank": 186
   },
   {
    "name": "claude-code-proxy",
@@ -6727,7 +6783,7 @@
    "url": "https://github.com/fuergaosi233/claude-code-proxy",
    "owner": "fuergaosi233",
    "owner_avatar": "https://avatars.githubusercontent.com/u/22197568?v=4",
-   "stars": 2795,
+   "stars": 2796,
    "forks": 420,
    "open_issues": 27,
    "language": "Python",
@@ -6740,7 +6796,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 38,
-   "rank": 185
+   "rank": 187
   },
   {
    "name": "setup-gateway",
@@ -6773,7 +6829,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 38,
-   "rank": 186
+   "rank": 188
   },
   {
    "name": "composer-api",
@@ -6795,42 +6851,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 38,
-   "rank": 187
-  },
-  {
-   "name": "opencode-fusion",
-   "full_name": "mihneaptu/opencode-fusion",
-   "slug": "mihneaptu-opencode-fusion",
-   "url": "https://github.com/mihneaptu/opencode-fusion",
-   "owner": "mihneaptu",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/223163739?v=4",
-   "stars": 216,
-   "forks": 15,
-   "open_issues": 0,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-08-24T10:53:47Z",
-   "created_at": "2026-06-30T15:40:45Z",
-   "description": "Main agent plans and reviews; cheaper sidekick edits. Devin Fusion pattern for OpenCode",
-   "source_description": "Main agent plans and reviews; cheaper sidekick edits. Devin Fusion pattern for OpenCode",
-   "description_review": {},
-   "topics": [
-    "ai-agents",
-    "ai-coding",
-    "claude-code",
-    "codex",
-    "coding-agents",
-    "devin-fusion",
-    "fusion",
-    "model-routing",
-    "multi-agent",
-    "opencode",
-    "opencode-config",
-    "sidekick"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 38,
-   "rank": 188
+   "rank": 189
   },
   {
    "name": "ccproxy",
@@ -6873,7 +6894,7 @@
    ],
    "category": "Routers",
    "momentum": 37,
-   "rank": 189
+   "rank": 190
   },
   {
    "name": "qwengate",
@@ -6911,7 +6932,42 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 37,
-   "rank": 190
+   "rank": 191
+  },
+  {
+   "name": "opencode-fusion",
+   "full_name": "mihneaptu/opencode-fusion",
+   "slug": "mihneaptu-opencode-fusion",
+   "url": "https://github.com/mihneaptu/opencode-fusion",
+   "owner": "mihneaptu",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/223163739?v=4",
+   "stars": 216,
+   "forks": 15,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-08-24T10:53:47Z",
+   "created_at": "2026-06-30T15:40:45Z",
+   "description": "Main agent plans and reviews; cheaper sidekick edits. Devin Fusion pattern for OpenCode",
+   "source_description": "Main agent plans and reviews; cheaper sidekick edits. Devin Fusion pattern for OpenCode",
+   "description_review": {},
+   "topics": [
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "devin-fusion",
+    "fusion",
+    "model-routing",
+    "multi-agent",
+    "opencode",
+    "opencode-config",
+    "sidekick"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 37,
+   "rank": 192
   },
   {
    "name": "claude-model-router-hook",
@@ -6954,7 +7010,7 @@
    ],
    "category": "Routers",
    "momentum": 36,
-   "rank": 191
+   "rank": 193
   },
   {
    "name": "openai-api-proxy",
@@ -6980,7 +7036,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 35,
-   "rank": 192
+   "rank": 194
   },
   {
    "name": "gemini-business2api",
@@ -7012,7 +7068,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 35,
-   "rank": 193
+   "rank": 195
   },
   {
    "name": "qwen2api",
@@ -7033,8 +7089,8 @@
    "description_review": {},
    "topics": [],
    "category": "Gateways & Proxies",
-   "momentum": 35,
-   "rank": 194
+   "momentum": 34,
+   "rank": 196
   },
   {
    "name": "modelpointer",
@@ -7055,8 +7111,8 @@
    "description_review": {},
    "topics": [],
    "category": "Routers",
-   "momentum": 35,
-   "rank": 195
+   "momentum": 34,
+   "rank": 197
   },
   {
    "name": "openai-forward",
@@ -7086,7 +7142,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 33,
-   "rank": 196
+   "rank": 198
   },
   {
    "name": "UncommonRoute",
@@ -7117,7 +7173,7 @@
    ],
    "category": "Routers",
    "momentum": 33,
-   "rank": 197
+   "rank": 199
   },
   {
    "name": "auth2api",
@@ -7139,7 +7195,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 33,
-   "rank": 198
+   "rank": 200
   },
   {
    "name": "Misceo",
@@ -7171,7 +7227,7 @@
    ],
    "category": "Routers",
    "momentum": 33,
-   "rank": 199
+   "rank": 201
   },
   {
    "name": "claude-code-gpt-5-codex",
@@ -7180,7 +7236,7 @@
    "url": "https://github.com/teremterem/claude-code-gpt-5-codex",
    "owner": "teremterem",
    "owner_avatar": "https://avatars.githubusercontent.com/u/5508002?v=4",
-   "stars": 240,
+   "stars": 239,
    "forks": 27,
    "open_issues": 7,
    "language": "Python",
@@ -7211,7 +7267,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 32,
-   "rank": 200
+   "rank": 202
   },
   {
    "name": "Gozar",
@@ -7254,7 +7310,7 @@
    ],
    "category": "Routers",
    "momentum": 32,
-   "rank": 201
+   "rank": 203
   },
   {
    "name": "cursor-deepseek",
@@ -7280,7 +7336,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 31,
-   "rank": 202
+   "rank": 204
   },
   {
    "name": "tinyrouter",
@@ -7302,7 +7358,7 @@
    "topics": [],
    "category": "Routers",
    "momentum": 31,
-   "rank": 203
+   "rank": 205
   },
   {
    "name": "GoRightLLM",
@@ -7324,7 +7380,7 @@
    "topics": [],
    "category": "Routers",
    "momentum": 30,
-   "rank": 204
+   "rank": 206
   },
   {
    "name": "codex-model-routing-team",
@@ -7355,41 +7411,7 @@
    ],
    "category": "Routers",
    "momentum": 29,
-   "rank": 205
-  },
-  {
-   "name": "dot-loom",
-   "full_name": "usedotai/dot-loom",
-   "slug": "usedotai-dot-loom",
-   "url": "https://github.com/usedotai/dot-loom",
-   "owner": "usedotai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/296000293?v=4",
-   "stars": 137,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-07-16T15:17:13Z",
-   "created_at": "2026-06-23T17:19:53Z",
-   "description": "Provider-pluggable orchestration runtime for multi-model AI inference. ( Sakana Fugu style )",
-   "source_description": "Provider-pluggable orchestration runtime for multi-model AI inference. ( Sakana Fugu style )",
-   "description_review": {},
-   "topics": [
-    "agents",
-    "ai",
-    "byok",
-    "dot",
-    "inference",
-    "llm",
-    "model-routing",
-    "multi-agent",
-    "ollama",
-    "openai-compatible",
-    "orchestration"
-   ],
-   "category": "Gateways & Proxies",
-   "momentum": 29,
-   "rank": 206
+   "rank": 207
   },
   {
    "name": "openacme",
@@ -7432,7 +7454,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 29,
-   "rank": 207
+   "rank": 208
   },
   {
    "name": "phoenix",
@@ -7467,7 +7489,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 29,
-   "rank": 208
+   "rank": 209
   },
   {
    "name": "gemini-for-claude-code",
@@ -7496,7 +7518,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 28,
-   "rank": 209
+   "rank": 210
   },
   {
    "name": "privacy-filter",
@@ -7531,7 +7553,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 28,
-   "rank": 210
+   "rank": 211
   },
   {
    "name": "openai-cloudflare",
@@ -7553,7 +7575,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 28,
-   "rank": 211
+   "rank": 212
   },
   {
    "name": "intense-rp-next",
@@ -7592,7 +7614,41 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 28,
-   "rank": 212
+   "rank": 213
+  },
+  {
+   "name": "dot-loom",
+   "full_name": "usedotai/dot-loom",
+   "slug": "usedotai-dot-loom",
+   "url": "https://github.com/usedotai/dot-loom",
+   "owner": "usedotai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/296000293?v=4",
+   "stars": 137,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-07-16T15:17:13Z",
+   "created_at": "2026-06-23T17:19:53Z",
+   "description": "Provider-pluggable orchestration runtime for multi-model AI inference. ( Sakana Fugu style )",
+   "source_description": "Provider-pluggable orchestration runtime for multi-model AI inference. ( Sakana Fugu style )",
+   "description_review": {},
+   "topics": [
+    "agents",
+    "ai",
+    "byok",
+    "dot",
+    "inference",
+    "llm",
+    "model-routing",
+    "multi-agent",
+    "ollama",
+    "openai-compatible",
+    "orchestration"
+   ],
+   "category": "Gateways & Proxies",
+   "momentum": 28,
+   "rank": 214
   },
   {
    "name": "millwright",
@@ -7626,7 +7682,7 @@
    ],
    "category": "Routers",
    "momentum": 28,
-   "rank": 213
+   "rank": 215
   },
   {
    "name": "raycast-ai-openrouter-proxy",
@@ -7655,7 +7711,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 27,
-   "rank": 214
+   "rank": 216
   },
   {
    "name": "claude-code-nexus",
@@ -7684,7 +7740,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 27,
-   "rank": 215
+   "rank": 217
   },
   {
    "name": "free-llm-gateway",
@@ -7706,7 +7762,7 @@
    "topics": [],
    "category": "Routers",
    "momentum": 26,
-   "rank": 216
+   "rank": 218
   },
   {
    "name": "AIRouter",
@@ -7728,7 +7784,7 @@
    "topics": [],
    "category": "Routers",
    "momentum": 25,
-   "rank": 217
+   "rank": 219
   },
   {
    "name": "aigne-hub",
@@ -7756,7 +7812,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 25,
-   "rank": 218
+   "rank": 220
   },
   {
    "name": "llm-api",
@@ -7789,7 +7845,7 @@
    ],
    "category": "Multi-Provider SDKs",
    "momentum": 25,
-   "rank": 219
+   "rank": 221
   },
   {
    "name": "SmarterRouter",
@@ -7828,7 +7884,7 @@
    ],
    "category": "Routers",
    "momentum": 25,
-   "rank": 220
+   "rank": 222
   },
   {
    "name": "cnllm",
@@ -7871,7 +7927,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 24,
-   "rank": 221
+   "rank": 223
   },
   {
    "name": "gemini-cli-proxy",
@@ -7893,7 +7949,7 @@
    "topics": [],
    "category": "Gateways & Proxies",
    "momentum": 24,
-   "rank": 222
+   "rank": 224
   },
   {
    "name": "adk-ts",
@@ -7920,7 +7976,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 24,
-   "rank": 223
+   "rank": 225
   },
   {
    "name": "infermux",
@@ -7963,7 +8019,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 24,
-   "rank": 224
+   "rank": 226
   },
   {
    "name": "OpenVitamin",
@@ -8005,7 +8061,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 24,
-   "rank": 225
+   "rank": 227
   },
   {
    "name": "openaiee",
@@ -8030,7 +8086,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 23,
-   "rank": 226
+   "rank": 228
   },
   {
    "name": "openapis",
@@ -8073,7 +8129,7 @@
    ],
    "category": "Multi-Provider SDKs",
    "momentum": 23,
-   "rank": 227
+   "rank": 229
   },
   {
    "name": "maestro",
@@ -8112,7 +8168,7 @@
    ],
    "category": "Gateways & Proxies",
    "momentum": 23,
-   "rank": 228
+   "rank": 230
   }
  ]
 }

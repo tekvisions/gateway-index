@@ -1608,6 +1608,29 @@
         }
       ],
       "evidence_sha256": "e595a9c464c3a042cbd64e427d247b53c7d4b9d4bd4f1fc438adaeabbdbc0782"
+    },
+    {
+      "slug": "studioplatforms-aistupidmeter-web",
+      "entity": "StudioPlatforms/aistupidmeter-web",
+      "canonical_url": "https://gateway.kymatalabs.com/p/studioplatforms-aistupidmeter-web/",
+      "repository": "https://github.com/StudioPlatforms/aistupidmeter-web",
+      "summary": "Publisher description of StudioPlatforms/aistupidmeter-web: AI Stupid Level, independent, continuous LLM benchmarks (coding, reasoning, tool use), drift detection and a benchmark-driven Smart Router. Web app source; methodology public, test tasks private. The saved 2026-12-16 catalog classified it under Routers.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Routers work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-16T04:43:51.023921+00:00",
+      "reviewed_on": "2026-12-16",
+      "last_successful_source_commit": "0bcc2b2e08fe0cd34d28d8f800332c0aa24694c6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-16 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/StudioPlatforms/aistupidmeter-web/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "bb767c643b45a38fe79b152353790b2d8d2b8fd4ebfeb889ac5609e79bc798e5",
+          "blob_sha": "9a9aba989eed9f48ddd07f87bd8991db9e9374db"
+        }
+      ],
+      "evidence_sha256": "bb767c643b45a38fe79b152353790b2d8d2b8fd4ebfeb889ac5609e79bc798e5"
     }
   ],
   "retirements": [],
