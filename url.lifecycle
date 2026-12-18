@@ -1631,6 +1631,75 @@
         }
       ],
       "evidence_sha256": "bb767c643b45a38fe79b152353790b2d8d2b8fd4ebfeb889ac5609e79bc798e5"
+    },
+    {
+      "slug": "taichuy-1flowbase",
+      "entity": "taichuy/1flowbase",
+      "canonical_url": "https://gateway.kymatalabs.com/p/taichuy-1flowbase/",
+      "repository": "https://github.com/taichuy/1flowbase",
+      "summary": "Publisher description of taichuy/1flowbase: Single-binary Rust + PostgreSQL AI Gateway, streaming PII redaction proxy, cross-agent log memory, 4-tool Progressive MCP & low-code app runtime. The saved 2026-12-17 catalog classified it under Gateways & Proxies.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Gateways & Proxies work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-17T16:28:35.754702+00:00",
+      "reviewed_on": "2026-12-18",
+      "last_successful_source_commit": "bb1e9aa12e4612a636401ed2e3832b4563763b41",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-18 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/taichuy/1flowbase/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5b9b4f327ffa6c96f225645ce47466988471854f67bb328355cfe4eb1b072d1a",
+          "blob_sha": "b732dbc8f6b57281fc8b5806994d05efe6b81675"
+        }
+      ],
+      "evidence_sha256": "5b9b4f327ffa6c96f225645ce47466988471854f67bb328355cfe4eb1b072d1a"
+    },
+    {
+      "slug": "xyaz1313-phoenix",
+      "entity": "xyaz1313/phoenix",
+      "canonical_url": "https://gateway.kymatalabs.com/p/xyaz1313-phoenix/",
+      "repository": "https://github.com/xyaz1313/phoenix",
+      "summary": "The saved 2026-12-17 catalog classified xyaz1313/phoenix under Gateways & Proxies; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Gateways & Proxies work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-17T16:28:35.754702+00:00",
+      "reviewed_on": "2026-12-18",
+      "last_successful_source_commit": "bb1e9aa12e4612a636401ed2e3832b4563763b41",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-18 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/xyaz1313/phoenix/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "6a11d9be84883ce4413f80b973a9dc02895b6e91e0da0cb5c36c6a0c5bd8e395",
+          "blob_sha": "23f0a9e6292bb73293d1e466d7e2fe0c12e16f13"
+        }
+      ],
+      "evidence_sha256": "6a11d9be84883ce4413f80b973a9dc02895b6e91e0da0cb5c36c6a0c5bd8e395"
+    },
+    {
+      "slug": "yatuk-tamga",
+      "entity": "yatuk/tamga",
+      "canonical_url": "https://gateway.kymatalabs.com/p/yatuk-tamga/",
+      "repository": "https://github.com/yatuk/tamga",
+      "summary": "Publisher description of yatuk/tamga: Self-hosted LLM security proxy. PII redaction, prompt injection defense, KVKK/GDPR/PCI-DSS compliance. Sub-millisecond latency. The saved 2026-12-17 catalog classified it under Self-Hosted Platforms.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Self-Hosted Platforms work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-17T16:28:35.754702+00:00",
+      "reviewed_on": "2026-12-18",
+      "last_successful_source_commit": "bb1e9aa12e4612a636401ed2e3832b4563763b41",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-18 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/yatuk/tamga/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "4c39bc9e309d04660d4dc7053f2d8925b136f2c33ad6493d471a6ff03e6467f1",
+          "blob_sha": "43b73ffc8ca118e6954dbd92bcd878aa847da297"
+        }
+      ],
+      "evidence_sha256": "4c39bc9e309d04660d4dc7053f2d8925b136f2c33ad6493d471a6ff03e6467f1"
     }
   ],
   "retirements": [],
