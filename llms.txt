@@ -2,8 +2,8 @@
 
 > The Gateway Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-24T17:12:33.711264+00:00
-Current catalog records: 230
+Snapshot collected: 2026-12-25T17:12:23.464036+00:00
+Current catalog records: 232
 
 ## Sources and interpretation
 
@@ -30,27 +30,28 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [fosrl/pangolin](https://gateway.kymatalabs.com/p/fosrl-pangolin/) — Gateways & Proxies
 - [lidge-jun/opencodex](https://gateway.kymatalabs.com/p/lidge-jun-opencodex/) — Multi-Provider SDKs
 - [apache/apisix](https://gateway.kymatalabs.com/p/apache-apisix/) — Gateways & Proxies
+- [huizhi-ai/AI-IAM](https://gateway.kymatalabs.com/p/huizhi-ai-ai-iam/) — Self-Hosted Platforms
 - [TykTechnologies/tyk](https://gateway.kymatalabs.com/p/tyktechnologies-tyk/) — Gateways & Proxies
 - [maximhq/bifrost](https://gateway.kymatalabs.com/p/maximhq-bifrost/) — Gateways & Proxies
 - [higress-group/higress](https://gateway.kymatalabs.com/p/higress-group-higress/) — Gateways & Proxies
-- [huizhi-ai/AI-IAM](https://gateway.kymatalabs.com/p/huizhi-ai-ai-iam/) — Self-Hosted Platforms
 - [mnfst/llm-gateway](https://gateway.kymatalabs.com/p/mnfst-llm-gateway/) — Gateways & Proxies
 - [sherwinvishesh/Intelligent-Model-Router](https://gateway.kymatalabs.com/p/sherwinvishesh-intelligent-model-router/) — Routers
+- [modelgo/dsh-modelgo-provider](https://gateway.kymatalabs.com/p/modelgo-dsh-modelgo-provider/) — Gateways & Proxies
 - [TestingSpecialist999/Global-AI-API-Gateway-Rankings](https://gateway.kymatalabs.com/p/testingspecialist999-global-ai-api-gateway-rankings/) — Gateways & Proxies
 - [tbphp/gpt-load](https://gateway.kymatalabs.com/p/tbphp-gpt-load/) — Gateways & Proxies
 - [agentgateway/agentgateway](https://gateway.kymatalabs.com/p/agentgateway-agentgateway/) — Gateways & Proxies
 - [vllm-project/semantic-router](https://gateway.kymatalabs.com/p/vllm-project-semantic-router/) — Routers
-- [BlockRunAI/ClawRouter](https://gateway.kymatalabs.com/p/blockrunai-clawrouter/) — Routers
 - [weave-os/router](https://gateway.kymatalabs.com/p/weave-os-router/) — Routers
-- [PawanOsman/OpenCursor](https://gateway.kymatalabs.com/p/pawanosman-opencursor/) — Gateways & Proxies
 - [allswebtech/hoprig](https://gateway.kymatalabs.com/p/allswebtech-hoprig/) — Gateways & Proxies
-- [modelgo/dsh-modelgo-provider](https://gateway.kymatalabs.com/p/modelgo-dsh-modelgo-provider/) — Gateways & Proxies
 - [justlovemaki/AIClient2API](https://gateway.kymatalabs.com/p/justlovemaki-aiclient2api/) — Routers
-- [katanemo/plano](https://gateway.kymatalabs.com/p/katanemo-plano/) — Routers
+- [BlockRunAI/ClawRouter](https://gateway.kymatalabs.com/p/blockrunai-clawrouter/) — Routers
+- [PawanOsman/OpenCursor](https://gateway.kymatalabs.com/p/pawanosman-opencursor/) — Gateways & Proxies
 - [kgateway-dev/kgateway](https://gateway.kymatalabs.com/p/kgateway-dev-kgateway/) — Gateways & Proxies
 - [looplj/axonhub](https://gateway.kymatalabs.com/p/looplj-axonhub/) — Observability Gateways
 - [IBM/mcp-context-forge](https://gateway.kymatalabs.com/p/ibm-mcp-context-forge/) — Gateways & Proxies
 - [aimod-cc/Agent2API](https://gateway.kymatalabs.com/p/aimod-cc-agent2api/) — Routers
+- [katanemo/plano](https://gateway.kymatalabs.com/p/katanemo-plano/) — Routers
+- [algorithmicsuperintelligence/optillm](https://gateway.kymatalabs.com/p/algorithmicsuperintelligence-optillm/) — Gateways & Proxies
 - [cpamp-hq/cpamp](https://gateway.kymatalabs.com/p/cpamp-hq-cpamp/) — Observability Gateways
 - [yvgude/lean-ctx](https://gateway.kymatalabs.com/p/yvgude-lean-ctx/) — Gateways & Proxies
 - [Audrey-cn/agent-dispatch](https://gateway.kymatalabs.com/p/audrey-cn-agent-dispatch/) — Gateways & Proxies
@@ -58,10 +59,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [duolahypercho/codex-router](https://gateway.kymatalabs.com/p/duolahypercho-codex-router/) — Routers
 - [edison7009/EchoBird](https://gateway.kymatalabs.com/p/edison7009-echobird/) — Routers
 - [dwgx/WindsurfAPI](https://gateway.kymatalabs.com/p/dwgx-windsurfapi/) — Gateways & Proxies
-- [respanai/respan-gateway](https://gateway.kymatalabs.com/p/respanai-respan-gateway/) — Gateways & Proxies
-- [supercorp-ai/supergateway](https://gateway.kymatalabs.com/p/supercorp-ai-supergateway/) — Gateways & Proxies
-- [krakend/krakend-ce](https://gateway.kymatalabs.com/p/krakend-krakend-ce/) — Gateways & Proxies
-- [theagentrouter/agent-router](https://gateway.kymatalabs.com/p/theagentrouter-agent-router/) — Routers
+- [ShawTim/gemini-app2api](https://gateway.kymatalabs.com/p/shawtim-gemini-app2api/) — Gateways & Proxies
+- [Lukman-pillai/refx-nexus-5](https://gateway.kymatalabs.com/p/lukman-pillai-refx-nexus-5/) — Observability Gateways
+- [m4rthavargas4968/litellm](https://gateway.kymatalabs.com/p/m4rthavargas4968-litellm/) — Caching & Cost
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
