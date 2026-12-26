@@ -1746,6 +1746,29 @@
         }
       ],
       "evidence_sha256": "7e80ed1fb3542116783904f558f4949f8d2fa3ba7908830d612d18be363a8f15"
+    },
+    {
+      "slug": "paiartcom-clipal",
+      "entity": "PAIArtCom/Clipal",
+      "canonical_url": "https://gateway.kymatalabs.com/p/paiartcom-clipal/",
+      "repository": "https://github.com/PAIArtCom/Clipal",
+      "summary": "The saved 2026-12-25 catalog classified PAIArtCom/Clipal under Routers; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Routers work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-25T17:12:23.464036+00:00",
+      "reviewed_on": "2026-12-26",
+      "last_successful_source_commit": "51b3ca687bf881ffceb263610640dce275f17859",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-26 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/PAIArtCom/Clipal/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "fcd804d3dcb5c4e8df6eadae81b1e193f63fa5607684f7eab056352ad982ae97",
+          "blob_sha": "4ae2d5c954d12d763047edfc5104bc955552e568"
+        }
+      ],
+      "evidence_sha256": "fcd804d3dcb5c4e8df6eadae81b1e193f63fa5607684f7eab056352ad982ae97"
     }
   ],
   "retirements": [],
