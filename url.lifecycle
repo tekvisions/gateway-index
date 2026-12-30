@@ -1792,6 +1792,53 @@
         }
       ],
       "evidence_sha256": "c14db19fbf4f7c3036adef9bdfa7cc06391c9388de45c585c9db91d3dcb126ae"
+    },
+    {
+      "slug": "mithun50-openclaw-termux",
+      "entity": "mithun50/openclaw-termux",
+      "canonical_url": "https://gateway.kymatalabs.com/p/mithun50-openclaw-termux/",
+      "repository": "https://github.com/mithun50/openclaw-termux",
+      "summary": "Publisher description of mithun50/openclaw-termux: Run OpenClaw AI Gateway on Android, standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Termux CLI package. The saved 2026-12-29 catalog classified it under Gateways & Proxies.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Gateways & Proxies work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-29T17:54:17.695278+00:00",
+      "reviewed_on": "2026-12-30",
+      "last_successful_source_commit": "0b9d85c67e7ac48d4ac2a7423c156dba8f74ffc6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/mithun50/openclaw-termux/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "f9e0a8ccf9861273fcb83abc45a3ae6975c5f951f70febc4308dec3c911ad5dc",
+          "blob_sha": "85788c2ffeff6e3ed03d02ba2f33fbbc9ac74a76"
+        }
+      ],
+      "evidence_sha256": "f9e0a8ccf9861273fcb83abc45a3ae6975c5f951f70febc4308dec3c911ad5dc"
+    },
+    {
+      "slug": "mnfst-llm-gateway",
+      "entity": "mnfst/llm-gateway",
+      "canonical_url": "https://gateway.kymatalabs.com/p/mnfst-llm-gateway/",
+      "previous_repository": "https://github.com/mnfst/llm-gateway",
+      "repository": "https://github.com/mnfst/manifest",
+      "summary": "Publisher description of mnfst/llm-gateway: Open Source LLM Gateway 🦚. The saved 2026-12-29 catalog classified it under Gateways & Proxies.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Gateways & Proxies work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves mnfst/llm-gateway to mnfst/manifest. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-29T17:54:17.695278+00:00",
+      "reviewed_on": "2026-12-30",
+      "last_successful_source_commit": "0b9d85c67e7ac48d4ac2a7423c156dba8f74ffc6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/mnfst/manifest/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "85888fbf3a863f2fbd61a392f0f2ea5a7f82a00ad8ad174af9b62238cf24c102",
+          "blob_sha": "16e15c9ac5f2dc7a91d923bfcbf5cb00cd8ce980"
+        }
+      ],
+      "evidence_sha256": "85888fbf3a863f2fbd61a392f0f2ea5a7f82a00ad8ad174af9b62238cf24c102"
     }
   ],
   "retirements": [],
